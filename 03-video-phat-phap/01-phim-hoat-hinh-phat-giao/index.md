@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Khám Phá Trọn Bộ 3 Tuyển Tập Hoạt Hình Phật Giáo (46 Tập)
+## 2. Khám Phá Trọn Bộ 3 Tuyển Tập Hoạt Hình Phật Giáo (47 Tập)
 
 Toàn bộ các tập phim trên kênh **Hải Triều Âm** được sắp xếp mạch lạc theo **3 chủ đề lớn**, trong đó **mỗi câu chuyện đều có sẵn Lời mở đầu và Bài học cuộc sống ứng dụng thực tế vào đời sống hằng ngày**:
 

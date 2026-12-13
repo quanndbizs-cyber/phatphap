@@ -13,7 +13,7 @@ meta:
 mediaplayer:
   videohub:
     items:
-    - badge: '🌸 Phim Hoạt Hình • 46 Tập & MV'
+    - badge: '🌸 Phim Hoạt Hình • 47 Tập & MV'
       title: 'Phim Hoạt Hình Phật Giáo — Chú Tiểu Chân Tâm (Chơn Tâm)'
       url: '/video-phat-phap/phim-hoat-hinh-phat-giao'
       cover: 'https://i.ytimg.com/vi/lcwaSemdNaI/maxresdefault.jpg'
@@ -37,12 +37,12 @@ mediaplayer:
       cover: 'https://i.ytimg.com/vi/dWRWjh13d2Q/maxresdefault.jpg'
       desc: 'Theo bước chú Tiểu gặp gỡ chư Phật, Bồ Tát, tìm hiểu hiếu đạo hồi hướng, quán chiếu vô thường nơi các cõi trời và khám phá quê hương Tây Phương Cực Lạc.'
       cta: 'Xem 14 Tập Du Hành Mười Phương →'
-    - badge: '☸ Bộ 3 • 20 Tập Khám Phá Tâm'
+    - badge: '☸ Bộ 3 • 21 Tập Khám Phá Tâm'
       title: 'Đi Tìm Chân Tâm Qua Kinh Thủ Lăng Nghiêm'
       url: '/video-phat-phap/phim-hoat-hinh-phat-giao/kham-pha-chan-tam-kinh-lang-nghiem'
       cover: 'https://i.ytimg.com/vi/DbtCYL5kOQQ/hqdefault.jpg'
       desc: 'Chuỗi đối thoại sinh động, hóm hỉnh giữa Đức Phật và chú Tiểu giúp người trẻ nhận diện ''Ông Chủ thật sự'' nơi tâm mình, không còn bị suy nghĩ quá mức dẫn dắt.'
-      cta: 'Xem 20 Tập Đi Tìm Chân Tâm →'
+      cta: 'Xem 21 Tập Đi Tìm Chân Tâm →'
     - badge: '🎬 Pháp Thoại & Nhân Quả'
       title: 'Video Pháp Thoại, Hộ Niệm & Nhân Quả Đời Thường'
       url: '/video-phat-phap/video-phap-am-va-nhan-qua'

@@ -8,4 +8,4 @@
 
 ---
 
-*👉 Xem tiếp bộ phim tiếp theo:* **[Phần 3: Hành Trình Đi Tìm Chân Tâm Qua Kinh Thủ Lăng Nghiêm (20 Tập) →](/video-phat-phap/phim-hoat-hinh-phat-giao/kham-pha-chan-tam-kinh-lang-nghiem)**
+*👉 Xem tiếp bộ phim tiếp theo:* **[Phần 3: Hành Trình Đi Tìm Chân Tâm Qua Kinh Thủ Lăng Nghiêm (21 Tập) →](/video-phat-phap/phim-hoat-hinh-phat-giao/kham-pha-chan-tam-kinh-lang-nghiem)**
