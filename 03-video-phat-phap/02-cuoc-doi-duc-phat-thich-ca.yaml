@@ -1,13 +1,13 @@
 meta:
-  title: 'Cuộc Đời Đức Phật Thích Ca — Biên Niên Sử Hoạt Hình Truyền Thuyết (ANM Phật Pháp)'
-  description: 'Trọn bộ phim hoạt hình lịch sử Cuộc Đời Đức Phật Thích Ca từ kênh ANM Phật Pháp: tái hiện theo dòng thời gian từ tiền thân phát nguyện, Đản sanh tại Lâm-tỳ-ni, bốn cảnh tượng cửa thành, vượt thành xuất gia đến sứ mệnh hoằng pháp sơ kỳ.'
+  title: 'Cuộc Đời Đức Phật Thích Ca — Phim Truyện Lịch Sử Truyền Thuyết (ANM Phật Pháp)'
+  description: 'Trọn bộ phim truyện lịch sử Cuộc Đời Đức Phật Thích Ca từ kênh ANM Phật Pháp: tái hiện chân thực theo dòng thời gian từ tiền thân phát nguyện, Đản sanh tại Lâm-tỳ-ni, bốn cửa thành, xuất gia, tu khổ hạnh – Trung Đạo, Đêm Thành Đạo đến hoằng pháp sơ kỳ.'
   heroimage: 'https://i.ytimg.com/vi/OxwOCFo3bOM/maxresdefault.jpg'
-  heroimagealt: 'Phim Hoạt Hình Lịch Sử Cuộc Đời Đức Phật Thích Ca — ANM Phật Pháp'
+  heroimagealt: 'Phim Truyện Lịch Sử Cuộc Đời Đức Phật Thích Ca — ANM Phật Pháp'
   owner: 'quannd'
   author: 'ANM Phật Pháp (@anmphatphap) • Biên tập: Tịnh Độ Liên Hoa'
   created: '2026-11-28'
-  modified: '2026-11-28'
-  time: '11-00-00'
+  modified: '2026-12-13'
+  time: '14-00-00'
   navtitle: 'Cuộc Đời Đức Phật Thích Ca'
   pageid: 'hoathinhpg00005'
 mediaplayer:
@@ -59,7 +59,7 @@ mediaplayer:
       chapter_label: 'Tập 4'
       era: '3. Vượt Thành Xuất Gia'
       location: 'Hoàng thành Ca-tỳ-la-vệ • Bờ sông Anoma'
-      duration: 'Phim dài'
+      duration: '30:24'
       title: 'Đức Phật Xuất Gia Và Hành Trình Tìm Đạo'
       video_url: 'https://www.youtube.com/watch?v=GHxdnH9_8Cs'
       narrative: |
@@ -69,14 +69,42 @@ mediaplayer:
       - 'Xa Nặc & ngựa Kiền Trắc'
       - 'Cắt tóc bên bờ sông Anoma'
       - 'Khởi đầu hành trình tìm đạo'
+    - episode: 5
+      chapter_label: 'Tập 5'
+      era: '4. Khổ Hạnh, Trung Đạo & Thành Đạo'
+      location: 'Rừng Uruvela • Dòng sông Ni-liên-thiền (Neranjara)'
+      duration: '24:56'
+      title: 'Đức Phật Tu Khổ Hạnh Và Tìm Ra Con Đường Trung Đạo'
+      video_url: 'https://www.youtube.com/watch?v=5a1w-9E7bmw'
+      narrative: |
+        Rời đạo tràng của đạo sĩ Uddaka Ramaputta, Sa-môn Gotama (Cồ-đàm) cùng năm vị đồng tu do Kiều Trần Như dẫn đầu bước vào sáu năm tu khổ hạnh khốc liệt tại rừng Uruvela bên dòng sông Ni-liên-thiền. Thân hình tiều tụy đến tận cùng nhưng Ngài nhận ra ép xác cực đoan không thể dẫn tới giải thoát tối hậu, đồng thời vượt qua cuộc đối thoại với Ma Vương Vasavatti về mười đạo quân phiền não. Từ đó, Bồ-tát thọ bát cháo sữa thanh tịnh của nàng Sujata và khai mở Con Đường Trung Đạo.
+      highlights:
+      - 'Sáu năm khổ hạnh tại Uruvela'
+      - 'Nhóm 5 anh em Kiều Trần Như'
+      - 'Mười đạo quân Ma Vương'
+      - 'Con Đường Trung Đạo'
+    - episode: 6
+      chapter_label: 'Tập 6'
+      era: '4. Khổ Hạnh, Trung Đạo & Thành Đạo'
+      location: 'Cội Bồ-đề (Bodhgaya) • Bờ sông Ni-liên-thiền'
+      duration: '49:58'
+      title: 'Đêm Thành Đạo Của Đức Phật Thích Ca Mâu Ni'
+      video_url: 'https://www.youtube.com/watch?v=jJHPzgg5TIg'
+      narrative: |
+        Sau khi nhận tám nắm cỏ kusa từ người cắt cỏ Sotthiya (Cát Tường), Bồ-tát an tọa trên Vô Địch Bảo Tọa dưới cội Bồ-đề thiêng liêng bên dòng sông Ni-liên-thiền, phát đại nguyện kiên cố không rời tòa ngồi cho đến khi thành tựu Chánh Giác. Trước thời khắc chuyển hóa vĩ đại được Chư Thiên và Thiên Long Bát Bộ hộ trì, Ma Vương Vasavatti kéo đại quân đến khảo nghiệm lần cuối nhưng hoàn toàn tan rã trước tâm từ bi và công đức Ba-la-mật vô lượng. Khi sao mai vừa mọc, Đức Phật chứng ngộ Tam Minh, thành bậc Chánh Đẳng Chánh Giác.
+      highlights:
+      - 'Cỏ kusa của Sotthiya & Vô Địch Bảo Tọa'
+      - 'Đại nguyện dưới cội Bồ-đề'
+      - 'Hàng phục Ma Vương Vasavatti'
+      - 'Chứng ngộ Vô Thượng Chánh Giác'
     - episode: 9
       chapter_label: 'Tập 9'
-      era: '4. Hoằng Pháp Sơ Kỳ'
+      era: '5. Hoằng Pháp Sơ Kỳ'
       location: 'Vườn Lộc Uyển (Isipatana) • Thành Ba-la-nại'
       duration: '20:14'
       title: 'Tăng Đoàn Phát Triển Và Sứ Mệnh Hoằng Pháp Đầu Tiên'
       video_url: 'https://www.youtube.com/watch?v=YHx8ziddEP0'
-      gap_before: '⏳ Các tập 5–8 (giai đoạn Khổ hạnh 6 năm, Thành đạo dưới cội Bồ-đề và Chuyển Pháp luân đầu tiên) hiện đang chờ kênh gốc ANM Phật Pháp phát hành tiếp — sẽ được cập nhật vào đúng vị trí này ngay khi ra mắt.'
+      gap_before: '⏳ Các tập 7–8 (giai đoạn sau khi Thành Đạo và lần Chuyển Pháp Luân đầu tiên tại vườn Lộc Uyển) hiện đang chờ kênh gốc ANM Phật Pháp phát hành tiếp — sẽ được cập nhật vào đúng vị trí này ngay khi ra mắt.'
       narrative: |
         Tiếp nối buổi Chuyển Pháp luân tại vườn Lộc Uyển, Đức Phật thuyết giảng Kinh Vô Ngã Tướng giúp năm anh em Tỳ-kheo Kiều Trần Như chứng đắc quả vị A-la-hán. Ánh sáng Chánh pháp nhanh chóng cảm hóa công tử Yasa (Da-xá) cùng song thân và năm mươi bốn người bạn đồng hành. Khi Tăng đoàn hội tụ đủ sáu mươi vị A-la-hán đầu tiên, Đức Thế Tôn ban lời phó chúc lịch sử: «Này các Tỳ-kheo, hãy lên đường du hành vì hạnh phúc, vì an lạc của số đông, vì lòng thương tưởng cho đời».
       highlights:
@@ -86,7 +114,7 @@ mediaplayer:
       - '60 vị A-la-hán lên đường hoằng pháp'
     - episode: 10
       chapter_label: 'Tập 10'
-      era: '4. Hoằng Pháp Sơ Kỳ'
+      era: '5. Hoằng Pháp Sơ Kỳ'
       location: 'Làng Ưu-lâu-tần-loa (Uruvela) • Sông Ni-liên-thiền'
       duration: '17:14'
       title: 'Đức Phật Hiển Lộ Thần Thông Và Hóa Độ Ba Anh Em Ca Diếp'
