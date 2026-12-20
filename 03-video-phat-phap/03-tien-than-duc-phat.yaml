@@ -1,0 +1,78 @@
+meta:
+  title: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (7 Tập • Thiền Viện Tại Tâm)'
+  description: 'Tuyển tập 7 câu chuyện Tiền Thân Đức Phật (Bổn Sinh / Jātaka) từ kênh Thiền Viện Tại Tâm: Ẩn sĩ Thiện Huệ, Vua Thi Tỳ, Hoàng tử Ma-ha-tát-đỏa, Chú Thỏ trên mặt trăng, Vua Khỉ, Nai Chúa Lộc Uyển và Thái tử giả câm 16 năm.'
+  heroimage: 'https://i.ytimg.com/vi/yY3Obc8ZZoU/maxresdefault.jpg'
+  heroimagealt: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (Thiền Viện Tại Tâm)'
+  owner: 'quannd'
+  author: 'Thiền Viện Tại Tâm • Biên tập: Tịnh Độ Liên Hoa'
+  created: '2026-12-20'
+  modified: '2026-12-20'
+  time: '07-00-00'
+  navtitle: 'Tiền Thân Đức Phật'
+  pageid: 'tienthandp00001'
+mediaplayer:
+  videos:
+    items:
+    - id: 1
+      topic: 'Đại Nguyện & Khởi Đầu Bồ-đề'
+      title: 'Tập 1: Kiếp Đầu Tiên Của Đức Phật – Ẩn Sĩ Nằm Xuống Bùn Cho Một Vị Phật Bước Qua'
+      duration: '39:54'
+      video_url: 'https://www.youtube.com/watch?v=yY3Obc8ZZoU'
+      intro: |
+        Trước khi thành Phật dưới cội Bồ-đề, Đức Phật Thích Ca đã đi một con đường dài vô lượng kiếp. Con đường ấy bắt đầu từ một lời đại nguyện thiêng liêng khi chàng ẩn sĩ trẻ Thiện Huệ (Sumedha) không ngần ngại nằm xuống vũng bùn lầy, xõa mái tóc dài làm cầu cho Đức Phật Nhiên Đăng cùng chư Tăng bước qua.
+        Tập mở đầu khơi nguồn toàn bộ loạt truyện Tiền Thân: lý tưởng lớn lao nào đã nâng bước Bồ-tát vượt qua muôn kiếp luân hồi?
+      lesson: 'Mọi thành tựu lớn trong đời đều khởi phát từ một tâm nguyện chân thành và sự khiêm cung biết phụng sự. Khi dám hạ cái tôi xuống như tấm thảm lót đường cho điều thiện lành, ta đã gieo hạt giống cao quý nhất cho tương lai của chính mình.'
+    - id: 2
+      topic: 'Hộ Sinh & Nhẫn Nhục'
+      title: 'Tập 2: Vua Thi Tỳ Bước Lên Bàn Cân Để Cứu Một Con Chim Bồ Câu'
+      duration: '37:17'
+      video_url: 'https://www.youtube.com/watch?v=7WthXN_v740'
+      intro: |
+        Một buổi chiều nọ, chú chim bồ câu trắng hoảng hốt bay vào lòng vua Thi Tỳ (Sibi) cầu cứu, theo sau là con chim ưng đói khát đòi lại con mồi. Để giữ trọn lời hứa che chở mọi chúng sinh nương tựa mình mà vẫn không làm hại sinh mạng hay để kẻ khác phải đói khổ, nhà vua đã tự mình bước lên bàn cân.
+        Câu chuyện đặt ra bài toán khó về chữ Tín và lòng nhân ái trước áp lực thử thách khắc nghiệt.
+      lesson: 'Lòng từ bi chân thật không chọn cách đẩy phần thiệt thòi sang người yếu thế hơn, mà luôn đi kèm tinh thần bảo hộ sự sống và giữ trọn chữ Tín dù phải tự mình gánh chịu phần khó khăn.'
+    - id: 3
+      topic: 'Từ Bi Vô Ngã'
+      title: 'Tập 3: Hoàng Tử Út Ở Lại Bên Cọp Mẹ Đói Khi Hai Người Anh Quay Về'
+      duration: '35:01'
+      video_url: 'https://www.youtube.com/watch?v=UArIkNOV98Q'
+      intro: |
+        Ba anh em hoàng tử vào rừng dạo chơi, đến bên một vực sâu thì bắt gặp cọp mẹ vừa sinh bảy con, đói lả kiệt sức đến mức sắp ăn cả đàn con mới đẻ của mình. Hai người anh thương cảm nhưng đành quay trở về; chỉ riêng người em út — hoàng tử Ma-ha-tát-đỏa — lặng lẽ chọn ở lại.
+        Tập phim kể về một trong những tiền thân lay động lòng người nhất về đức hy sinh và tình thương vượt lên nỗi sợ hãi bản năng.
+      lesson: 'Nuôi dưỡng lòng trắc ẩn sâu sắc trước nỗi khổ của muôn loài: trong đời sống thường ngày, chỉ cần biết nghĩ cho nỗi khó khăn của người khác và sẵn sàng sẻ chia khi họ bước vào đường cùng, thế giới quanh ta đã ấm áp hơn rất nhiều.'
+    - id: 4
+      topic: 'Bố Thí Trọn Vẹn'
+      title: 'Tập 4: Bí Ẩn Hình Con Thỏ Trên Mặt Trăng – Đức Phật Kể Hơn 2.500 Năm Trước'
+      duration: '41:39'
+      video_url: 'https://www.youtube.com/watch?v=mNzEgU_gjNs'
+      intro: |
+        Dưới chân núi có bốn người bạn thân: thỏ, khỉ, chó rừng và rái cá. Đến ngày trai giới, một ông lão đói lả bước vào rừng xin ăn. Rái cá dâng cá, chó rừng dâng hũ sữa đông, khỉ hái xoài chín — riêng chú thỏ chỉ ăn cỏ dại nên chẳng có thức ăn gì hợp cho con người.
+        Thay vì mặc cảm bất lực, chú thỏ đã chọn cách bố thí trọn vẹn nhất khi nghĩ mình chẳng có gì trong tay.
+      lesson: 'Hạnh bố thí không đo bằng giá trị vật chất dư dả, mà đo bằng tấm lòng chân thành không giữ lại điều gì cho riêng sự ích kỷ. Ngay cả khi tưởng mình tay trắng, ta vẫn luôn có nụ cười, lời tử tế và tấm lòng sẵn sàng trao đi.'
+    - id: 5
+      topic: 'Trách Nhiệm & Xả Thân'
+      title: 'Tập 5: Người Đứng Đầu Là Người Đi Sau Cùng – Kiếp Trước Đức Phật Là Vua Khỉ'
+      duration: '38:16'
+      video_url: 'https://www.youtube.com/watch?v=AuHzRwqn9vU'
+      intro: |
+        Bên bờ sông Hằng có cây xoài cổ thụ nơi tám vạn con khỉ sinh sống bình yên dưới sự che chở của Vua Khỉ lông vàng. Một trái xoài vô tình trôi xuôi dòng về kinh thành Ba-la-nại; nhà vua nếm vị ngọt lạ liền kéo quân lên nguồn bao vây gốc cây trong đêm. Không còn đường lui, Vua Khỉ đã vươn thân mình qua dòng sông làm cây cầu sống cho cả đàn vượt sang bờ bên kia an toàn.
+        Câu chuyện khắc họa phẩm chất sáng ngời của người dẫn dắt có trách nhiệm.
+      lesson: 'Người đứng đầu chân chính không tìm cách thoát thân trước lúc hoạn nạn, mà luôn đặt sự bình an của tập thể, gia đình lên trên hết — lấy tinh thần phụng sự và trách nhiệm làm thước đo của uy tín.'
+    - id: 6
+      topic: 'Từ Bi Cảm Hóa'
+      title: 'Tập 6: Kiếp Trước Đức Phật Là Nai Chúa – Câu Chuyện Làm Nên Tên Vườn Lộc Uyển'
+      duration: '44:02'
+      video_url: 'https://www.youtube.com/watch?v=0GucUTnFAl4'
+      intro: |
+        Vì sao thánh địa nơi Đức Phật chuyển Pháp luân đầu tiên lại mang tên Vườn Nai (Lộc Uyển)? Ngày xưa gần thành Ba-la-nại, hai bầy nai bị lùa vào khu vườn kín, mỗi ngày phải cử một con ra tảng đá nộp mạng cho nhà vua. Một buổi sáng, lá thăm rơi trúng một nai mẹ đang mang thai, và Nai Chúa lông vàng đã bình thản bước ra thế mạng.
+        Tập phim kể lại khoảnh khắc tấm lòng từ bi không oán hận đã cảm hóa cả vị vua đam mê săn bắn.
+      lesson: 'Sự mềm mại nhưng kiên định của lòng từ bi có sức mạnh cảm hóa lớn hơn mọi bạo lực hay đối đầu; khi biết sống bao dung và bảo vệ những sinh linh yếu thế, ta đánh thức phần lương thiện sâu thẳm trong lòng người khác.'
+    - id: 7
+      topic: 'Xuất Ly & Giữ Tâm Thanh Tịnh'
+      title: 'Tập 7: Thái Tử Giả Câm Suốt 16 Năm Không Nói Một Lời – Vì Sao?'
+      duration: '43:47'
+      video_url: 'https://www.youtube.com/watch?v=lTuYQ_VWLOY'
+      intro: |
+        Một vị thái tử sinh ra trong nhung lụa, được cả kinh thành kỳ vọng nối ngôi, thế nhưng suốt mười sáu năm trời không hề nói một tiếng, không cười, không khóc, chịu đựng mọi thử thách bằng bánh ngọt, voi dữ, rắn độc hay lửa cháy. Bí mật đằng sau sự im lặng phi thường ấy bắt nguồn từ một buổi xử án mà thái tử chứng kiến khi mới một tuổi ngồi trên lòng vua cha.
+        Tập phim khép lại hành trình bằng bài học sâu sắc về trí tuệ tỉnh thức trước cám dỗ quyền lực.
+      lesson: 'Biết dừng lại trước những danh lợi có thể kéo mình vào vòng xoáy tạo nghiệp bất thiện; đôi khi giữ sự tĩnh lặng và bản lĩnh nội tâm vững vàng trước mọi thử thách bên ngoài chính là con đường bảo vệ phẩm hạnh trong sạch nhất.'
