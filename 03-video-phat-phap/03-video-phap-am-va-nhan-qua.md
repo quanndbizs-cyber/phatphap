@@ -6,4 +6,4 @@
 
 ---
 
-*👉 Quay lại:* **[Phim Hoạt Hình Phật Giáo — Hành Trình Chú Tiểu Chân Tâm (46 Tập)](/video-phat-phap/phim-hoat-hinh-phat-giao)** • **[Chuyên Mục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)**
+*👉 Quay lại:* **[Phim Hoạt Hình Phật Giáo — Hành Trình Chú Tiểu Chân Tâm (47 Tập)](/video-phat-phap/phim-hoat-hinh-phat-giao)** • **[Chuyên Mục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)**

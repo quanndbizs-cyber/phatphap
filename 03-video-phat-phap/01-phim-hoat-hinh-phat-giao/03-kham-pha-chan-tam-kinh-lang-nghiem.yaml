@@ -1,12 +1,12 @@
 meta:
-  title: 'Phần 3: Hành Trình Đi Tìm Chân Tâm (Kinh Thủ Lăng Nghiêm) — Hoạt Hình Phật Giáo (20 Tập)'
-  description: 'Trọn bộ 20 tập phim hoạt hình chuyển thể Kinh Thủ Lăng Nghiêm từ Tập 1 đến Tập 34 (3D mới nhất), giúp người trẻ nhận diện bản tâm bất động và hóa giải suy nghĩ quá mức.'
+  title: 'Phần 3: Hành Trình Đi Tìm Chân Tâm (Kinh Thủ Lăng Nghiêm) — Hoạt Hình Phật Giáo (21 Tập)'
+  description: 'Trọn bộ 21 tập phim hoạt hình chuyển thể Kinh Thủ Lăng Nghiêm từ Tập 1 đến các tập Hoạt Hình 3D mới nhất (Sắc Ấm & Thấy Bông Hoa Sen), giúp người trẻ nhận diện bản tâm bất động và hóa giải suy nghĩ quá mức.'
   heroimage: 'https://i.ytimg.com/vi/lcwaSemdNaI/maxresdefault.jpg'
   heroimagealt: 'Hoạt Hình Chú Tiểu Chân Tâm — Đi Tìm Chân Tâm (Kinh Thủ Lăng Nghiêm)'
   owner: 'quannd'
   author: 'Hải Triều Âm (@haitrieuamvn) • Biên tập: Tịnh Độ Liên Hoa'
   created: '2026-11-28'
-  modified: '2026-11-28'
+  modified: '2026-12-13'
   time: '08-50-00'
   navtitle: 'Đi Tìm Chân Tâm (Kinh Lăng Nghiêm)'
   pageid: 'hoathinhpg00004'
@@ -193,3 +193,12 @@ mediaplayer:
         Được trau chuốt ròng rã hơn ba tháng bằng đồ họa hoạt hình 3D sống động với vườn sen thanh mát, tiếng chim hót, tiếng nước chảy và tiếng chuông chùa ngân nga — tập phim đặt lại câu hỏi lắng đọng nhất bên hồ sen: khoảnh khắc ta lặng ngắm một đóa hoa, ai đang thực sự nhìn?
         Một tác phẩm nghệ thuật Phật giáo dịu êm dành tặng mọi tâm hồn đang tìm chút bình yên sau ngày dài mệt mỏi.
       lesson: 'Đem lại giây phút thiền vị ngay giữa đời thường: mỗi khi tâm căng thẳng, hãy thử dừng lại ngắm một nhành cây hay đóa hoa trong 30 giây mà không vội phán xét — bạn sẽ chạm lại được sự an nhiên trong trẻo vốn chưa từng rời xa mình.'
+    - id: 21
+      topic: 'Ngũ ấm & Sáu cửa giác quan'
+      title: 'Mắt Con Vẫn Sáng, Sao Con Không Thấy Gì? – Chú Tiểu Chân Tâm (Tập 1: Sắc Ấm — Trọn Tập)'
+      duration: '19:43'
+      video_url: 'https://www.youtube.com/watch?v=nvWxm0k2xFQ'
+      intro: |
+        Đêm ấy, Đức Phật dẫn chú Tiểu Chân Tâm (Chơn Tâm) bước vào một căn nhà tối đen. "Mắt con có sáng không?" – "Dạ sáng!" – "Vậy sao con không thấy mọi vật?" Chỉ khi một ngọn đèn được thắp lên, mọi sự vật hiện tượng xung quanh bỗng hiện rõ ràng — vốn ở nguyên đó, chưa từng mất đi.
+        Qua hình ảnh đời thường giản dị và gần gũi ấy, tập phim hoạt hình 3D mở đầu chuỗi Sắc Ấm giúp các bạn trẻ nhận ra: khi tâm lắng trong bình an nhưng thiếu ánh sáng trí tuệ soi đường, ta cũng giống như người mắt sáng mà ngồi giữa bóng tối.
+      lesson: 'Biết thắp lên "ngọn đèn trí tuệ" song hành cùng sự tĩnh tâm (chánh định): thay vì để cảm xúc hay hoàn cảnh mờ mịt dẫn dắt, hãy giữ tâm sáng suốt quan sát rõ bản chất mọi sự vật hiện tượng quanh mình để sống vững vàng, an nhiên và giúp ích cho đời.'
