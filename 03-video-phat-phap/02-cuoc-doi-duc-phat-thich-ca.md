@@ -16,4 +16,4 @@ Mời bạn theo dõi từng tập phim dọc theo **Trục Thời Gian Biên Ni
 
 ---
 
-*👉 Khám phá thêm trong chuyên mục Video Phật Pháp:* **[Phim Hoạt Hình Phật Giáo — Chú Tiểu Chân Tâm (47 Tập)](/video-phat-phap/phim-hoat-hinh-phat-giao)** • **[Video Pháp Thoại, Hộ Niệm & Nhân Quả](/video-phat-phap/video-phap-am-va-nhan-qua)**
+*👉 Khám phá thêm trong chuyên mục Video Phật Pháp:* **[Tiền Thân Đức Phật (9 Tập)](/video-phat-phap/tien-than-duc-phat)** • **[Phim Hoạt Hình Phật Giáo — Chú Tiểu Chân Tâm (47 Tập)](/video-phat-phap/phim-hoat-hinh-phat-giao)** • **[Video Pháp Thoại, Hộ Niệm & Nhân Quả](/video-phat-phap/video-phap-am-va-nhan-qua)**
