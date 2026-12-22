@@ -4004,6 +4004,238 @@
         dockIframeToFloatingVideo(ifr, title);
     };
 
+    window.tmPlayVideoInFloatingPip = function (embedUrl, title, drawerId) {
+        if (drawerId) {
+            var drawer = document.getElementById(drawerId);
+            var existingIfr = drawer ? drawer.querySelector("iframe") : null;
+            if (existingIfr) {
+                dockIframeToFloatingVideo(existingIfr, title || document.title);
+                return;
+            }
+        }
+        if (!embedUrl) return;
+        bgVideoConfirmed = true;
+
+        var box = ensureFloatingVideoBox();
+        var stage = document.getElementById("tm-fv-stage");
+        if (!stage) return;
+
+        var finalUrl = embedUrl;
+        if (finalUrl.indexOf("youtube.com/embed/") !== -1) {
+            if (finalUrl.indexOf("enablejsapi=") === -1) {
+                finalUrl += (finalUrl.indexOf("?") === -1 ? "?" : "&") + "enablejsapi=1";
+            }
+            if (finalUrl.indexOf("playsinline=") === -1) {
+                finalUrl += "&playsinline=1&rel=0";
+            }
+            finalUrl = finalUrl.replace(/([?&])(start|autoplay)=\d+(&|$)/g, "$1").replace(/[?&]+$/, "");
+            var vidId = extractYoutubeIdFromUrl(finalUrl);
+            var savedYt = vidId ? getSavedYtProgress(vidId) : null;
+            finalUrl += (finalUrl.indexOf("?") === -1 ? "?" : "&") + "autoplay=1" + (savedYt && savedYt.t > 8 ? ("&start=" + Math.floor(savedYt.t)) : "");
+        }
+
+        floatingVideoOriginUrl = window.location.pathname + window.location.search;
+        var titleEl = document.getElementById("tm-fv-title");
+        if (titleEl) titleEl.textContent = "🎬 " + (title || document.title);
+
+        stage.innerHTML = "";
+        box.classList.remove("is-minimized");
+        box.style.display = "block";
+
+        var newIfr = document.createElement("iframe");
+        newIfr.setAttribute("src", finalUrl);
+        newIfr.setAttribute("title", title || document.title);
+        newIfr.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen");
+        newIfr.setAttribute("allowfullscreen", "allowfullscreen");
+        stage.appendChild(newIfr);
+        if (typeof registerYoutubeIframe === "function") {
+            registerYoutubeIframe(newIfr, title || document.title);
+        }
+        syncFloatingVideoOriginBtn();
+    };
+
+    function ensureVideoThumbModal() {
+        var modal = document.getElementById("tm-vid-thumb-modal");
+        if (modal) return modal;
+        modal = document.createElement("div");
+        modal.id = "tm-vid-thumb-modal";
+        modal.className = "tm-vthumb-modal";
+        modal.style.display = "none";
+        modal.innerHTML =
+            '<div class="tm-vthumb-backdrop" onclick="window.tmCloseVideoThumbModal()"></div>' +
+            '<div class="tm-vthumb-dialog" role="dialog" aria-modal="true" aria-labelledby="tm-vthumb-title">' +
+            '  <div class="tm-vthumb-head">' +
+            '    <div class="tm-vthumb-title-wrap">' +
+            '      <h3 class="tm-vthumb-title" id="tm-vthumb-title"></h3>' +
+            '      <span class="tm-vthumb-dur" id="tm-vthumb-dur" style="display:none;"></span>' +
+            '    </div>' +
+            '    <button type="button" class="tm-vthumb-close" onclick="window.tmCloseVideoThumbModal()" aria-label="Đóng cửa sổ" title="Đóng (Esc)">✕</button>' +
+            '  </div>' +
+            '  <div class="tm-vthumb-img-wrap">' +
+            '    <img id="tm-vthumb-img" src="" alt="" class="tm-vthumb-img" />' +
+            '  </div>' +
+            '  <div class="tm-vthumb-desc" id="tm-vthumb-desc" style="display:none;"></div>' +
+            '  <div class="tm-vthumb-actions" id="tm-vthumb-actions"></div>' +
+            '</div>';
+        document.body.appendChild(modal);
+
+        if (!window._tmVthumbEscBound) {
+            window._tmVthumbEscBound = true;
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape") {
+                    window.tmCloseVideoThumbModal();
+                }
+            });
+        }
+        return modal;
+    }
+
+    window.tmCloseVideoThumbModal = function () {
+        var modal = document.getElementById("tm-vid-thumb-modal");
+        if (modal) {
+            modal.style.display = "none";
+        }
+        document.body.classList.remove("tm-kpc-modal-open");
+    };
+
+    window.tmOpenVideoThumbModal = function (btn) {
+        if (!btn) return;
+        var modal = ensureVideoThumbModal();
+
+        var drawerId  = btn.getAttribute("data-drawer-id") || "";
+        var embedUrl  = btn.getAttribute("data-embed-url") || "";
+        var videoUrl  = btn.getAttribute("data-video-url") || "";
+        var title     = btn.getAttribute("data-title") || document.title;
+        var dur       = btn.getAttribute("data-dur") || "";
+        var hasPip    = btn.getAttribute("data-pip") === "1";
+        var readUrl   = btn.getAttribute("data-read-url") || "";
+        var readLabel = btn.getAttribute("data-read-label") || "📖 Bài đọc liên quan";
+
+        var card = btn.closest ? btn.closest(".tm-vidstory-card, .tm-chronicle-card, .tm-story-card") : null;
+        var imgEl = btn.querySelector("img");
+        var imgSrc = imgEl ? (imgEl.currentSrc || imgEl.getAttribute("src") || "") : "";
+
+        var summaryText = "";
+        if (card) {
+            var descNode = card.querySelector(".tm-vidstory-intro-text, .tm-chronicle-narrative, .tm-summary-text");
+            if (descNode) {
+                summaryText = (descNode.textContent || descNode.innerText || "").replace(/\s+/g, " ").trim();
+                if (summaryText.length > 260) {
+                    summaryText = summaryText.slice(0, 257).trim() + "…";
+                }
+            }
+        }
+
+        var titleEl = document.getElementById("tm-vthumb-title");
+        if (titleEl) titleEl.textContent = title;
+
+        var durEl = document.getElementById("tm-vthumb-dur");
+        if (durEl) {
+            if (dur) {
+                durEl.textContent = "⏱ " + dur;
+                durEl.style.display = "inline-block";
+            } else {
+                durEl.style.display = "none";
+            }
+        }
+
+        var modalImg = document.getElementById("tm-vthumb-img");
+        if (modalImg) {
+            modalImg.alt = title;
+            modalImg.src = imgSrc;
+        }
+
+        var descEl = document.getElementById("tm-vthumb-desc");
+        if (descEl) {
+            if (summaryText) {
+                descEl.textContent = summaryText;
+                descEl.style.display = "block";
+            } else {
+                descEl.style.display = "none";
+            }
+        }
+
+        var actEl = document.getElementById("tm-vthumb-actions");
+        if (actEl) {
+            actEl.innerHTML = "";
+
+            // 1. Xem Phim Ngay (mở trực tiếp trong trang)
+            if (drawerId && embedUrl) {
+                var playBtn = document.createElement("button");
+                playBtn.type = "button";
+                playBtn.className = "tm-track-btn tm-track-btn-video tm-vthumb-btn-primary";
+                playBtn.textContent = "🎬 Xem Phim Ngay";
+                playBtn.onclick = function () {
+                    window.tmCloseVideoThumbModal();
+                    var dr = document.getElementById(drawerId);
+                    if (dr && (dr.style.display === "none" || !dr.innerHTML)) {
+                        window.tmToggleStoryVideo(drawerId, embedUrl, true);
+                    } else if (dr) {
+                        dr.scrollIntoView({ behavior: "smooth", block: "center" });
+                    }
+                };
+                actEl.appendChild(playBtn);
+            }
+
+            // 2. Bật ở nền (PiP) nếu video hỗ trợ
+            if (hasPip && embedUrl) {
+                var pipBtn = document.createElement("button");
+                pipBtn.type = "button";
+                pipBtn.className = "tm-abs-btn tm-btn-pip-video tm-vthumb-btn-pip";
+                pipBtn.textContent = "⬇ Bật ở nền (PiP)";
+                pipBtn.title = "Mở video ở cửa sổ nổi thu nhỏ góc màn hình để vừa xem vừa đọc trang khác";
+                pipBtn.onclick = function () {
+                    window.tmCloseVideoThumbModal();
+                    window.tmPlayVideoInFloatingPip(embedUrl, title, drawerId);
+                };
+                actEl.appendChild(pipBtn);
+            }
+
+            // 3. Bài đọc liên quan (nếu có)
+            if (readUrl) {
+                var readLink = document.createElement("a");
+                readLink.className = "tm-track-btn tm-track-btn-read";
+                readLink.href = readUrl;
+                readLink.textContent = readLabel;
+                if (/^https?:\/\//i.test(readUrl)) {
+                    readLink.target = "_blank";
+                    readLink.rel = "noopener noreferrer";
+                } else {
+                    readLink.onclick = function () { window.tmCloseVideoThumbModal(); };
+                }
+                actEl.appendChild(readLink);
+            }
+
+            // 4. Mở YouTube
+            if (videoUrl) {
+                var ytLink = document.createElement("a");
+                ytLink.className = "tm-track-action";
+                ytLink.href = videoUrl;
+                ytLink.target = "_blank";
+                ytLink.rel = "noopener noreferrer";
+                ytLink.textContent = "↗ Mở YouTube";
+                actEl.appendChild(ytLink);
+            }
+
+            // 5. Chia sẻ
+            var cardShareBtn = card ? card.querySelector(".tm-track-btn-share") : null;
+            if (cardShareBtn) {
+                var shareBtn = document.createElement("button");
+                shareBtn.type = "button";
+                shareBtn.className = "tm-track-btn tm-track-btn-share";
+                shareBtn.textContent = "🔗 Chia sẻ";
+                shareBtn.onclick = function () {
+                    window.tmCloseVideoThumbModal();
+                    cardShareBtn.click();
+                };
+                actEl.appendChild(shareBtn);
+            }
+        }
+
+        modal.style.display = "flex";
+        document.body.classList.add("tm-kpc-modal-open");
+    };
+
     /* --- Active Media Detection, Confirmation Modal & PJAX Seamless Router --- */
     function getActivePlayingMedia() {
         // 1. Check all HTML5 <audio> elements
