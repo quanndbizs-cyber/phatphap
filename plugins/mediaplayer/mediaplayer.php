@@ -44,8 +44,8 @@ class mediaplayer extends Plugin
             $this->handleGalleryDownload((string)$_GET['url']);
         }
         if (!$this->adminroute || $this->editorroute) {
-            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261128c');
-            $this->addJS('/mediaplayer/js/mediaplayer.js?20261128d');
+            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261222b');
+            $this->addJS('/mediaplayer/js/mediaplayer.js?20261222b');
         }
     }
 
@@ -1918,16 +1918,24 @@ class mediaplayer extends Plugin
             $vidBoxId = $uid . '_vdraw_' . $i;
 
             $thumbUrl = trim((string)($st['thumb'] ?? ''));
+            $fallbackThumb = '';
             if ($thumbUrl === '') {
                 $coverId = trim((string)($st['cover_id'] ?? ''));
                 if ($coverId === '' && !empty($normVid['videoId']) && !str_starts_with($normVid['videoId'], 'pl_')) {
                     $coverId = $normVid['videoId'];
                 }
                 if ($coverId !== '') {
-                    $thumbUrl = 'https://i.ytimg.com/vi/' . rawurlencode($coverId) . '/hqdefault.jpg';
+                    $thumbUrl = 'https://i.ytimg.com/vi/' . rawurlencode($coverId) . '/maxresdefault.jpg';
+                    $fallbackThumb = 'https://i.ytimg.com/vi/' . rawurlencode($coverId) . '/hqdefault.jpg';
                 }
             }
             $safeThumb = htmlspecialchars($thumbUrl, ENT_QUOTES, 'UTF-8');
+            $onErrAttr = $fallbackThumb !== ''
+                ? ' onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=\'' . htmlspecialchars($fallbackThumb, ENT_QUOTES, 'UTF-8') . '\';}"'
+                : '';
+            $supportsPip = str_contains((string)($normVid['url'] ?? ''), 'youtube.com/embed/') ? '1' : '0';
+            $rawReadThumb  = !empty($st['read_url']) ? htmlspecialchars($this->qualifyUrl(trim((string)$st['read_url'])), ENT_QUOTES, 'UTF-8') : '';
+            $rawReadLbl    = !empty($st['read_label']) ? htmlspecialchars((string)$st['read_label'], ENT_QUOTES, 'UTF-8') : '📖 Bài đọc liên quan';
 
             $combinedPlain = $rawTitle . ' ' . $rawTopic . ' ' . $rawIntro . ' ' . $rawLess . ' chon tam chan tam';
             $searchIndex   = htmlspecialchars(mb_strtolower($combinedPlain, 'UTF-8') . ' ' . $this->stripAccentsForSearch($combinedPlain), ENT_QUOTES, 'UTF-8');
@@ -1937,8 +1945,16 @@ class mediaplayer extends Plugin
 
             if ($safeThumb !== '' && $embedVid !== '') {
                 $html .= '    <div class="tm-vidstory-media">'
-                       . '      <button type="button" class="tm-vidstory-thumb-btn" onclick="window.tmToggleStoryVideo(\'' . $vidBoxId . '\', \'' . $embedVid . '\', true)" title="Bấm để mở phim ngay tại trang: ' . $title . '" aria-label="Xem phim: ' . $title . '">'
-                       . '        <img src="' . $safeThumb . '" alt="' . $title . '" loading="lazy" class="tm-vidstory-thumb-img" />'
+                       . '      <button type="button" class="tm-vidstory-thumb-btn" onclick="window.tmOpenVideoThumbModal(this)"'
+                       . '        data-drawer-id="' . $vidBoxId . '"'
+                       . '        data-embed-url="' . $embedVid . '"'
+                       . '        data-video-url="' . $safeVid . '"'
+                       . '        data-title="' . $title . '"'
+                       . '        data-dur="' . $dur . '"'
+                       . '        data-pip="' . $supportsPip . '"'
+                       . ($rawReadThumb !== '' ? ' data-read-url="' . $rawReadThumb . '" data-read-label="' . $rawReadLbl . '"' : '')
+                       . '        title="Bấm để xem ảnh lớn &amp; mở các tùy chọn (Xem phim, Bật ở nền, YouTube, Chia sẻ)" aria-label="Xem ảnh và tùy chọn: ' . $title . '">'
+                       . '        <img src="' . $safeThumb . '"' . $onErrAttr . ' alt="' . $title . '" loading="lazy" class="tm-vidstory-thumb-img" />'
                        . '        <span class="tm-vidstory-play-circle" aria-hidden="true">▶</span>'
                        . ($dur !== '' ? '<span class="tm-vidstory-dur-badge">' . $dur . '</span>' : '')
                        . '      </button>'
@@ -2118,8 +2134,16 @@ class mediaplayer extends Plugin
                    . '        <div class="tm-chronicle-body">';
 
             if ($safeThumb !== '' && $embedVid !== '') {
+                $supportsChronPip = str_contains((string)($normVid['url'] ?? ''), 'youtube.com/embed/') ? '1' : '0';
                 $html .= '          <div class="tm-chronicle-media">'
-                       . '            <button type="button" class="tm-vidstory-thumb-btn" onclick="window.tmToggleStoryVideo(\'' . $vidBoxId . '\', \'' . $embedVid . '\', true)" title="Xem tập phim: ' . $title . '" aria-label="Xem tập phim: ' . $title . '">'
+                       . '            <button type="button" class="tm-vidstory-thumb-btn" onclick="window.tmOpenVideoThumbModal(this)"'
+                       . '              data-drawer-id="' . $vidBoxId . '"'
+                       . '              data-embed-url="' . $embedVid . '"'
+                       . '              data-video-url="' . $safeVid . '"'
+                       . '              data-title="' . $title . '"'
+                       . '              data-dur="' . $dur . '"'
+                       . '              data-pip="' . $supportsChronPip . '"'
+                       . '              title="Bấm để xem ảnh lớn &amp; mở các tùy chọn (Xem phim, Bật ở nền, YouTube, Chia sẻ)" aria-label="Xem ảnh và tùy chọn: ' . $title . '">'
                        . '              <img src="' . $safeThumb . '"' . $onErrAttr . ' alt="' . $title . '" loading="lazy" class="tm-vidstory-thumb-img" />'
                        . '              <span class="tm-vidstory-play-circle" aria-hidden="true">▶</span>'
                        . ($dur !== '' ? '<span class="tm-vidstory-dur-badge">' . $dur . '</span>' : '')

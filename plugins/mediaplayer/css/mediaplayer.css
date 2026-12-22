@@ -4710,6 +4710,209 @@ body.tm-night-mode .tm-chronicle-gap-dot {
     }
 }
 
+/* ==========================================================================
+   Video Thumbnail Lightbox & Quick-Action Modal
+   ========================================================================== */
+.tm-vthumb-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10180;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.tm-vthumb-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(18, 12, 8, 0.78);
+    backdrop-filter: blur(4px);
+}
+
+.tm-vthumb-dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 680px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: #fffdf8;
+    border: 1px solid #d8c4a0;
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    padding: 18px 20px 20px 20px;
+    animation: tmVthumbPop 0.18s ease-out;
+}
+
+@keyframes tmVthumbPop {
+    from { opacity: 0; transform: scale(0.96) translateY(8px); }
+    to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.tm-vthumb-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.tm-vthumb-title-wrap {
+    flex: 1;
+    min-width: 0;
+}
+
+.tm-vthumb-title {
+    margin: 0 !important;
+    font-size: calc(1.12rem * var(--tm-font-scale, 1)) !important;
+    line-height: 1.4 !important;
+    font-weight: 700 !important;
+    color: #2b1d12 !important;
+}
+
+.tm-vthumb-dur {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #7c4a12;
+    background: #fbf2df;
+    border: 1px solid #ead5ae;
+    border-radius: 6px;
+    padding: 1px 8px;
+}
+
+.tm-vthumb-close {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #dfd1b8 !important;
+    background: #f7efe2 !important;
+    color: #4a3728 !important;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tm-vthumb-close:hover {
+    background: #6e2b19 !important;
+    color: #fff8e7 !important;
+    border-color: #6e2b19 !important;
+}
+
+.tm-vthumb-img-wrap {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #1c140e;
+    border: 1px solid #dfd1b8;
+    margin-bottom: 12px;
+}
+
+.tm-vthumb-img {
+    width: 100%;
+    height: auto;
+    max-height: 55vh;
+    object-fit: cover;
+    display: block;
+}
+
+.tm-vthumb-desc {
+    font-size: calc(0.92rem * var(--tm-font-scale, 1));
+    line-height: 1.62;
+    color: #47382b;
+    background: #faf6ee;
+    border: 1px solid #e7dac4;
+    border-radius: 10px;
+    padding: 10px 13px;
+    margin-bottom: 14px;
+}
+
+.tm-vthumb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.tm-vthumb-btn-primary {
+    padding: 8px 15px !important;
+    font-size: 0.9rem !important;
+}
+
+.tm-vthumb-btn-pip {
+    padding: 8px 14px !important;
+    font-size: 0.88rem !important;
+}
+
+html.tm-night-mode .tm-vthumb-dialog,
+body.tm-night-mode .tm-vthumb-dialog {
+    background: #1f1914;
+    border-color: #46372b;
+}
+
+html.tm-night-mode .tm-vthumb-title,
+body.tm-night-mode .tm-vthumb-title {
+    color: #f5ebd9 !important;
+}
+
+html.tm-night-mode .tm-vthumb-desc,
+body.tm-night-mode .tm-vthumb-desc {
+    background: #18130f;
+    border-color: #3b2f25;
+    color: #d9cbb8;
+}
+
+html.tm-night-mode .tm-vthumb-close,
+body.tm-night-mode .tm-vthumb-close {
+    background: #2b2119 !important;
+    border-color: #46372b !important;
+    color: #e6dac8 !important;
+}
+
+@media (max-width: 600px) {
+    .tm-vthumb-dialog {
+        padding: 14px 14px 16px 14px;
+        border-radius: 12px;
+    }
+}
+
+.tm-ospip-hint,
+.tm-vthumb-ospip-note {
+    width: 100%;
+    font-size: 0.81rem;
+    line-height: 1.5;
+    color: #5c4632;
+    background: #fbf6eb;
+    border: 1px dashed #d6be96;
+    border-radius: 8px;
+    padding: 7px 11px;
+    margin-top: 4px;
+}
+
+.tm-ospip-hint {
+    width: auto;
+    flex: 1;
+    min-width: 220px;
+    margin-top: 0;
+}
+
+html.tm-night-mode .tm-ospip-hint,
+body.tm-night-mode .tm-ospip-hint,
+html.tm-night-mode .tm-vthumb-ospip-note,
+body.tm-night-mode .tm-vthumb-ospip-note {
+    background: #231b15;
+    border-color: #4f3d2d;
+    color: #decbb3;
+}
+
+
+
 
 
 
