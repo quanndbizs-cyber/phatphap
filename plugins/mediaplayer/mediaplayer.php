@@ -44,8 +44,8 @@ class mediaplayer extends Plugin
             $this->handleGalleryDownload((string)$_GET['url']);
         }
         if (!$this->adminroute || $this->editorroute) {
-            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261222a');
-            $this->addJS('/mediaplayer/js/mediaplayer.js?20261222a');
+            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261222b');
+            $this->addJS('/mediaplayer/js/mediaplayer.js?20261222b');
         }
     }
 

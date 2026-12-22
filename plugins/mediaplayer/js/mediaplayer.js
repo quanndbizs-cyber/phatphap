@@ -793,9 +793,10 @@
             drawer.innerHTML =
                 resumeHtml +
                 '<div class="tm-story-video-frame">' +
-                '  <iframe src="' + escapeHtml(finalUrl) + '" title="' + escapeHtml(vidTitle) + '" style="width:100%; height:400px; border:none; border-radius:8px;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
-                '  <div class="tm-abs-controls-bar" style="margin-top:6px; justify-content:flex-end;">' +
-                '    <button type="button" class="tm-abs-btn tm-btn-pip-video" onclick="window.tmDockEmbedVideo(this)" title="Thu nhỏ video xuống góc màn hình để vừa xem vừa đọc bài khác">⬇ Xem nền (Thu nhỏ)</button>' +
+                '  <iframe src="' + escapeHtml(finalUrl) + '" title="' + escapeHtml(vidTitle) + '" style="width:100%; height:400px; border:none; border-radius:8px;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
+                '  <div class="tm-abs-controls-bar" style="margin-top:6px; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">' +
+                '    <span class="tm-ospip-hint">📱 <strong>Xem ngoài trình duyệt (nền điện thoại):</strong> Phóng to toàn màn hình (<strong>⛶</strong>) → bấm nút <strong>PiP</strong> góc trên trái</span>' +
+                '    <button type="button" class="tm-abs-btn tm-btn-pip-video" onclick="window.tmDockEmbedVideo(this)" title="Thu nhỏ video ở góc màn hình để vừa xem vừa đọc các bài khác trên web">⬇ Thu nhỏ trên web</button>' +
                 '  </div>' +
                 '</div>';
 
@@ -807,6 +808,12 @@
             if (ifr && typeof registerYoutubeIframe === "function") {
                 registerYoutubeIframe(ifr, vidTitle);
             }
+
+            setTimeout(function () {
+                try {
+                    drawer.scrollIntoView({ behavior: "smooth", block: "center" });
+                } catch (e) {}
+            }, 60);
         } else {
             drawer.style.display = "none";
             drawer.innerHTML = "";
@@ -4177,13 +4184,13 @@
                 actEl.appendChild(playBtn);
             }
 
-            // 2. Bật ở nền (PiP) nếu video hỗ trợ
+            // 2. Thu nhỏ trên web (chỉ trong website)
             if (hasPip && embedUrl) {
                 var pipBtn = document.createElement("button");
                 pipBtn.type = "button";
                 pipBtn.className = "tm-abs-btn tm-btn-pip-video tm-vthumb-btn-pip";
-                pipBtn.textContent = "⬇ Bật ở nền (PiP)";
-                pipBtn.title = "Mở video ở cửa sổ nổi thu nhỏ góc màn hình để vừa xem vừa đọc trang khác";
+                pipBtn.textContent = "⬇ Thu nhỏ trên web";
+                pipBtn.title = "Thu nhỏ video xuống góc màn hình để vừa xem vừa đọc bài khác trên website";
                 pipBtn.onclick = function () {
                     window.tmCloseVideoThumbModal();
                     window.tmPlayVideoInFloatingPip(embedUrl, title, drawerId);
@@ -4229,6 +4236,13 @@
                     cardShareBtn.click();
                 };
                 actEl.appendChild(shareBtn);
+            }
+
+            if (hasPip) {
+                var osNote = document.createElement("div");
+                osNote.className = "tm-vthumb-ospip-note";
+                osNote.innerHTML = '📱 <strong>Muốn đưa video ra ngoài trình duyệt (nền điện thoại):</strong> Bấm <strong>🎬 Xem Phim Ngay</strong> → <strong>Phóng to toàn màn hình (⛶)</strong> → bấm biểu tượng <strong>PiP</strong> ở góc trên trái.';
+                actEl.appendChild(osNote);
             }
         }
 

@@ -4882,6 +4882,36 @@ body.tm-night-mode .tm-vthumb-close {
     }
 }
 
+.tm-ospip-hint,
+.tm-vthumb-ospip-note {
+    width: 100%;
+    font-size: 0.81rem;
+    line-height: 1.5;
+    color: #5c4632;
+    background: #fbf6eb;
+    border: 1px dashed #d6be96;
+    border-radius: 8px;
+    padding: 7px 11px;
+    margin-top: 4px;
+}
+
+.tm-ospip-hint {
+    width: auto;
+    flex: 1;
+    min-width: 220px;
+    margin-top: 0;
+}
+
+html.tm-night-mode .tm-ospip-hint,
+body.tm-night-mode .tm-ospip-hint,
+html.tm-night-mode .tm-vthumb-ospip-note,
+body.tm-night-mode .tm-vthumb-ospip-note {
+    background: #231b15;
+    border-color: #4f3d2d;
+    color: #decbb3;
+}
+
+
 
 
 
