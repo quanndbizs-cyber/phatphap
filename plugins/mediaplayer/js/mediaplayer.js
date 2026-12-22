@@ -4078,7 +4078,8 @@
             '    </div>' +
             '    <button type="button" class="tm-vthumb-close" onclick="window.tmCloseVideoThumbModal()" aria-label="Đóng cửa sổ" title="Đóng (Esc)">✕</button>' +
             '  </div>' +
-            '  <div class="tm-vthumb-img-wrap">' +
+            '  <div class="tm-vthumb-stage" id="tm-vthumb-stage"></div>' +
+            '  <div class="tm-vthumb-img-wrap" id="tm-vthumb-img-wrap" style="display:none;">' +
             '    <img id="tm-vthumb-img" src="" alt="" class="tm-vthumb-img" />' +
             '  </div>' +
             '  <div class="tm-vthumb-desc" id="tm-vthumb-desc" style="display:none;"></div>' +
@@ -4099,6 +4100,15 @@
 
     window.tmCloseVideoThumbModal = function () {
         var modal = document.getElementById("tm-vid-thumb-modal");
+        var stage = document.getElementById("tm-vthumb-stage");
+        if (stage) {
+            var ifr = stage.querySelector("iframe");
+            if (ifr && ifr.id && ytStates[ifr.id]) {
+                saveYtProgress(ytStates[ifr.id].videoId, ytStates[ifr.id].currentTime, ytStates[ifr.id].title);
+                delete ytStates[ifr.id];
+            }
+            stage.innerHTML = "";
+        }
         if (modal) {
             modal.style.display = "none";
         }
@@ -4146,10 +4156,62 @@
             }
         }
 
+        var stageEl = document.getElementById("tm-vthumb-stage");
+        var imgWrapEl = document.getElementById("tm-vthumb-img-wrap");
         var modalImg = document.getElementById("tm-vthumb-img");
         if (modalImg) {
             modalImg.alt = title;
             modalImg.src = imgSrc;
+        }
+
+        // Mount video player immediately inside the popup so user sees the video frame right away!
+        var showingVideo = false;
+        if (stageEl && embedUrl) {
+            var finalUrl = embedUrl;
+            if (finalUrl.indexOf("youtube.com/embed/") !== -1) {
+                if (finalUrl.indexOf("enablejsapi=") === -1) {
+                    finalUrl += (finalUrl.indexOf("?") === -1 ? "?" : "&") + "enablejsapi=1";
+                }
+                if (finalUrl.indexOf("playsinline=") === -1) {
+                    finalUrl += "&playsinline=1&rel=0";
+                }
+                if (finalUrl.indexOf("autoplay=") === -1) {
+                    finalUrl += "&autoplay=1";
+                }
+            }
+            var vidId = extractYoutubeIdFromUrl(finalUrl);
+            var savedYt = vidId ? getSavedYtProgress(vidId) : null;
+            var resumeBanner = "";
+            if (savedYt && savedYt.t > 8) {
+                resumeBanner =
+                    '<div class="tm-resume-banner" style="margin-bottom:8px;">' +
+                    '  <span class="tm-resume-banner-text">↺ Lần trước đang xem đến <strong>' + formatDur(savedYt.t) + '</strong></span>' +
+                    '  <div class="tm-resume-banner-actions">' +
+                    '    <button type="button" class="tm-resume-btn-play" onclick="window.tmSeekYoutubeInContainer(document.getElementById(\'tm-vthumb-stage\'), ' + Math.floor(savedYt.t) + '); this.closest(\'.tm-resume-banner\').remove();">▶ Xem tiếp từ ' + formatDur(savedYt.t) + '</button>' +
+                    '    <button type="button" class="tm-resume-btn-reset" onclick="this.closest(\'.tm-resume-banner\').remove();">Đóng</button>' +
+                    '  </div>' +
+                    '</div>';
+            }
+
+            stageEl.innerHTML =
+                resumeBanner +
+                '<div class="tm-vthumb-video-box">' +
+                '  <iframe src="' + escapeHtml(finalUrl) + '" title="' + escapeHtml(title) + '" class="tm-vthumb-iframe" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
+                '</div>';
+            stageEl.style.display = "block";
+            if (imgWrapEl) imgWrapEl.style.display = "none";
+            showingVideo = true;
+
+            var modalIfr = stageEl.querySelector("iframe");
+            if (modalIfr && typeof registerYoutubeIframe === "function") {
+                registerYoutubeIframe(modalIfr, title);
+            }
+        } else {
+            if (stageEl) {
+                stageEl.innerHTML = "";
+                stageEl.style.display = "none";
+            }
+            if (imgWrapEl) imgWrapEl.style.display = "block";
         }
 
         var descEl = document.getElementById("tm-vthumb-desc");
@@ -4166,22 +4228,25 @@
         if (actEl) {
             actEl.innerHTML = "";
 
-            // 1. Xem Phim Ngay (mở trực tiếp trong trang)
-            if (drawerId && embedUrl) {
-                var playBtn = document.createElement("button");
-                playBtn.type = "button";
-                playBtn.className = "tm-track-btn tm-track-btn-video tm-vthumb-btn-primary";
-                playBtn.textContent = "🎬 Xem Phim Ngay";
-                playBtn.onclick = function () {
-                    window.tmCloseVideoThumbModal();
-                    var dr = document.getElementById(drawerId);
-                    if (dr && (dr.style.display === "none" || !dr.innerHTML)) {
-                        window.tmToggleStoryVideo(drawerId, embedUrl, true);
-                    } else if (dr) {
-                        dr.scrollIntoView({ behavior: "smooth", block: "center" });
+            // 1. Chuyển đổi xem Ảnh bìa / Khung video
+            if (embedUrl && imgSrc && stageEl && imgWrapEl) {
+                var toggleViewBtn = document.createElement("button");
+                toggleViewBtn.type = "button";
+                toggleViewBtn.className = "tm-track-btn tm-track-btn-video tm-vthumb-btn-primary";
+                toggleViewBtn.textContent = "🖼 Xem ảnh bìa lớn";
+                toggleViewBtn.onclick = function () {
+                    showingVideo = !showingVideo;
+                    if (showingVideo) {
+                        stageEl.style.display = "block";
+                        imgWrapEl.style.display = "none";
+                        toggleViewBtn.textContent = "🖼 Xem ảnh bìa lớn";
+                    } else {
+                        stageEl.style.display = "none";
+                        imgWrapEl.style.display = "block";
+                        toggleViewBtn.textContent = "🎬 Quay lại khung phim";
                     }
                 };
-                actEl.appendChild(playBtn);
+                actEl.appendChild(toggleViewBtn);
             }
 
             // 2. Thu nhỏ trên web (chỉ trong website)
@@ -4192,8 +4257,14 @@
                 pipBtn.textContent = "⬇ Thu nhỏ trên web";
                 pipBtn.title = "Thu nhỏ video xuống góc màn hình để vừa xem vừa đọc bài khác trên website";
                 pipBtn.onclick = function () {
-                    window.tmCloseVideoThumbModal();
-                    window.tmPlayVideoInFloatingPip(embedUrl, title, drawerId);
+                    var liveIfr = stageEl ? stageEl.querySelector("iframe") : null;
+                    if (liveIfr) {
+                        dockIframeToFloatingVideo(liveIfr, title);
+                        window.tmCloseVideoThumbModal();
+                    } else {
+                        window.tmCloseVideoThumbModal();
+                        window.tmPlayVideoInFloatingPip(embedUrl, title, drawerId);
+                    }
                 };
                 actEl.appendChild(pipBtn);
             }
@@ -4241,7 +4312,7 @@
             if (hasPip) {
                 var osNote = document.createElement("div");
                 osNote.className = "tm-vthumb-ospip-note";
-                osNote.innerHTML = '📱 <strong>Muốn đưa video ra ngoài trình duyệt (nền điện thoại):</strong> Bấm <strong>🎬 Xem Phim Ngay</strong> → <strong>Phóng to toàn màn hình (⛶)</strong> → bấm biểu tượng <strong>PiP</strong> ở góc trên trái.';
+                osNote.innerHTML = '📱 <strong>Đưa video ra ngoài trình duyệt (nền điện thoại):</strong> Bấm <strong>Phóng to toàn màn hình (⛶)</strong> ngay trên video → bấm biểu tượng <strong>PiP</strong> ở góc trên trái.';
                 actEl.appendChild(osNote);
             }
         }

@@ -4716,7 +4716,7 @@ body.tm-night-mode .tm-chronicle-gap-dot {
 .tm-vthumb-modal {
     position: fixed;
     inset: 0;
-    z-index: 10180;
+    z-index: 100010;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -4734,7 +4734,7 @@ body.tm-night-mode .tm-chronicle-gap-dot {
     position: relative;
     z-index: 1;
     width: 100%;
-    max-width: 680px;
+    max-width: 720px;
     max-height: 92vh;
     overflow-y: auto;
     background: #fffdf8;
@@ -4743,6 +4743,26 @@ body.tm-night-mode .tm-chronicle-gap-dot {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     padding: 18px 20px 20px 20px;
     animation: tmVthumbPop 0.18s ease-out;
+}
+
+.tm-vthumb-stage {
+    margin-bottom: 12px;
+}
+
+.tm-vthumb-video-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #120d09;
+    border: 1px solid #dfd1b8;
+}
+
+.tm-vthumb-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
 }
 
 @keyframes tmVthumbPop {
