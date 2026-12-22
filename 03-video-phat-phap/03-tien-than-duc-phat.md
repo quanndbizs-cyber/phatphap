@@ -8,7 +8,7 @@
 
 Trước khi thị hiện đản sanh làm Thái tử Tất Đạt Đa và thành tựu quả vị Vô Thượng Chánh Đẳng Chánh Giác dưới cội Bồ-đề, Bồ-tát đã trải qua vô lượng kiếp tu tập giữa muôn loài — lúc là một vị ẩn sĩ nằm xuống bùn lầy, lúc là bậc quân vương thương dân, lúc lại mang thân chú thỏ nhỏ bé, vua khỉ hay nai chúa giữa rừng sâu.
 
-Tuyển tập **Tiền Thân Đức Phật** tuyển chọn 7 câu chuyện Bổn Sinh cảm động và sâu sắc nhất, giúp người xem cảm nhận rõ: sự giác ngộ vĩ đại của Đức Phật không đến từ phép màu ngẫu nhiên, mà được kết tinh từng ngày qua những **hạnh lành Ba-la-mật** bình dị mà cao quý — **Đại Nguyện, Hộ Sinh, Từ Bi, Bố Thí, Trách Nhiệm, Cảm Hóa và Xuất Ly**.
+Tuyển tập **Tiền Thân Đức Phật** tuyển chọn 9 câu chuyện Bổn Sinh cảm động và sâu sắc nhất, giúp người xem cảm nhận rõ: sự giác ngộ vĩ đại của Đức Phật không đến từ phép màu ngẫu nhiên, mà được kết tinh từng ngày qua những **hạnh lành Ba-la-mật** bình dị mà cao quý — **Đại Nguyện, Hộ Sinh, Từ Bi, Bố Thí, Trách Nhiệm, Cảm Hóa, Xuất Ly, Biết Ơn và Tinh Tấn**.
 
 [:videolist id="videos" :]
 
