@@ -23,6 +23,8 @@ Chuyên mục **Pháp Hộ Niệm** được xây dựng làm **kim chỉ nam v�
    * Nhận diện 4 nhóm chướng ngại lớn từ phía gia đình, người bệnh, nghiệp lực lâm chung và chính hộ viên — cùng phương pháp hóa giải thiết thực và **10 điều cốt tử** để hành trì thành tựu.
 7. **[Sách Nói: 48 Tọa Đàm Hộ Niệm Chú Ý — Cư Sĩ Diệu Âm (Trọn Bộ 23 Bài MP3)](/phat-giao/phap-ho-niem/sach-noi-48-toa-dam-ho-niem-chu-y)**
    * Trọn bộ 23 phần pháp âm sách nói (*Tọa đàm 1 → 48*, nguồn [Tịnh Tông Học Hội](https://ph.tinhtong.vn/Home/MP3?p=MP3*-+z+CS+Dieu+Am*48+Toa+Dam+Ho+Niem+Chu+Y)) do **Cư sĩ Diệu Âm Úc Châu** thực hiện tại Niệm Phật Đường A Di Đà Brisbane, tích hợp trình phát MP3 trực tiếp, tóm tắt từng phần và liên kết đối chiếu với **[Bài 5: Tâm Yếu Pháp Hộ Niệm](/phat-giao/phap-ho-niem/tam-yeu-tu-hoc-48-toa-dam-ho-niem)**.
+8. **[Bài 8: Nghi Thức Trợ Niệm Cho Người Niệm Phật (Toàn Tập & Hướng Dẫn Khai Thị Theo Thời Điểm)](/phat-giao/phap-ho-niem/nghi-thuc-tro-niem-nguoi-niem-phat)**
+   * Bộ nghi thức trợ niệm chuẩn mực kèm **Mục lục đầy đủ** đi tới từng phần (15 quy định gia đình, nghi thức khởi lễ & hồi hướng, khai thị người bệnh, oan gia trái chủ, dấu hiệu lâm chung – hấp hối, khai thị hương linh sau tắt thở, thăm khám điểm ấm, tẩm liệm, hộ trì 49 ngày và nghi thức phóng sinh), phân định rõ **thời điểm & hoàn cảnh áp dụng** và liên kết trực tiếp tới **[Các Bài Khai Thị Mẫu & Thực Tế](/phat-giao/cac-bai-khai-thi)**.
 
 ---
 

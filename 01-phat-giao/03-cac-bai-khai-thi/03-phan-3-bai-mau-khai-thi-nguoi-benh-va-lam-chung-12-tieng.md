@@ -1,7 +1,7 @@
 # Phần 3: Bài Mẫu Khai Thị Người Bệnh & Lâm Chung 12 Tiếng (Bài 020 - 051)
 
 > **Pháp môn:** Tịnh Độ Chuyên Tu • **Chủ biên:** Ban Hộ Niệm • **Bấm số trên đài niệm Phật:** 020 - 051  
-> 📻 **Kho Audiobookshelf:** [Mở Album 20 bài khai thị mẫu (ly_YSmkgPO)](https://qts-home.duckdns.org/audiobookshelf/share/ly_YSmkgPO) • [↑ Về Mục Lục Toàn Bộ 424 Bài](/phat-giao/cac-bai-khai-thi)
+> 📻 **Kho Audiobookshelf:** [Mở Album 20 bài khai thị mẫu (ly_YSmkgPO)](https://qts-home.duckdns.org/audiobookshelf/share/ly_YSmkgPO) • [↑ Về Mục Lục Toàn Bộ 424 Bài](/phat-giao/cac-bai-khai-thi) • [📿 Xem Nghi Thức Trợ Niệm Toàn Tập](/phat-giao/phap-ho-niem/nghi-thuc-tro-niem-nguoi-niem-phat)
 >
 > Tuyển tập 20 bài khai thị chuẩn mực được trích từ hai tập tài liệu: *`Tập Bài Đọc Khai Thị Hộ Niệm In Ấn`* và *`Tập Bài Đọc Khai Thị Sau Khi Mất 12 Tiếng Đầy Đủ`*. Mỗi bài đều được ghép đồng bộ giữa file âm thanh MP3 chất lượng cao và toàn văn bài đọc để vừa nghe vừa theo dõi văn bản trang nghiêm.
 
