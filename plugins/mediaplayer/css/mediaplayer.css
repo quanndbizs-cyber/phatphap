@@ -5055,7 +5055,7 @@ body.tm-night-mode .tm-vid-toc-dur {
     color: #b5a390;
 }
 
-/* Floating Mục Lục (nổi ở góc dưới trái giống mục lục truyện audio) */
+/* Floating Mục Lục (nổi ở góc dưới trái giống mục lục truyện audio, có thể kéo di chuyển) */
 .tm-vid-float-toc {
     position: fixed;
     left: 16px;
@@ -5068,7 +5068,24 @@ body.tm-night-mode .tm-vid-toc-dur {
     transition: bottom 0.2s ease;
 }
 
-body.tm-has-floating-audio .tm-vid-float-toc {
+.tm-vid-float-toc.is-open {
+    z-index: 100005;
+}
+
+.tm-vid-float-toc.is-drop-down {
+    flex-direction: column-reverse;
+}
+
+.tm-vid-float-toc.is-align-right {
+    align-items: flex-end;
+}
+
+.tm-vid-float-toc.is-dragging {
+    transition: none;
+    user-select: none;
+}
+
+body.tm-has-floating-audio .tm-vid-float-toc:not(.is-custom-pos) {
     bottom: 124px;
 }
 
@@ -5083,9 +5100,22 @@ body.tm-has-floating-audio .tm-vid-float-toc {
     color: #ffefc7;
     font-size: 0.9rem;
     font-weight: 700;
-    cursor: pointer;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tm-vid-float-toc.is-dragging .tm-vid-float-toc-btn,
+.tm-vid-float-toc.is-dragging .tm-vid-float-toc-head {
+    cursor: grabbing;
+}
+
+.tm-vid-float-toc-grip {
+    opacity: 0.72;
+    font-size: 0.95rem;
+    letter-spacing: -1px;
 }
 
 .tm-vid-float-toc-btn:hover {
@@ -5096,7 +5126,7 @@ body.tm-has-floating-audio .tm-vid-float-toc {
 .tm-vid-float-toc-panel {
     display: none;
     width: 340px;
-    max-width: calc(100vw - 32px);
+    max-width: calc(100vw - 24px);
     max-height: min(68vh, 460px);
     background: #fffdf8;
     border: 1.5px solid #d4af37;
@@ -5119,6 +5149,9 @@ body.tm-has-floating-audio .tm-vid-float-toc {
     color: #ffefc7;
     font-weight: 700;
     font-size: 0.92rem;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
 }
 
 .tm-vid-float-toc-close {

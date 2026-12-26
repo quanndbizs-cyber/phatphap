@@ -4545,6 +4545,9 @@
                     window.tmReinitThemePage();
                 }
                 initPageMediaWidgets(true);
+                if (typeof window.tmInitVidFloatTocDrag === "function") {
+                    window.tmInitVidFloatTocDrag();
+                }
                 syncFloatingVideoOriginBtn();
 
                 setPjaxLoadingBar(100);
@@ -4792,10 +4795,118 @@
         });
     }
 
+    function updateFloatTocAlignment(wrap) {
+        if (!wrap) return;
+        var btn = wrap.querySelector(".tm-vid-float-toc-btn");
+        var rect = (btn || wrap).getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        var vw = window.innerWidth || document.documentElement.clientWidth || 1200;
+        wrap.classList.toggle("is-drop-down", rect.top < vh * 0.45);
+        wrap.classList.toggle("is-align-right", (rect.left + rect.width / 2) > vw * 0.5);
+    }
+
+    function applyFloatTocPosition(wrap, left, top) {
+        if (!wrap) return;
+        var vw = window.innerWidth || document.documentElement.clientWidth || 1200;
+        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        var rect = wrap.getBoundingClientRect();
+        var maxL = Math.max(8, vw - rect.width - 8);
+        var maxT = Math.max(8, vh - rect.height - 8);
+        var clL = Math.max(8, Math.min(left, maxL));
+        var clT = Math.max(8, Math.min(top, maxT));
+        wrap.classList.add("is-custom-pos");
+        wrap.style.left = clL + "px";
+        wrap.style.top = clT + "px";
+        wrap.style.right = "auto";
+        wrap.style.bottom = "auto";
+        return { left: clL, top: clT };
+    }
+
+    window.tmInitVidFloatTocDrag = function () {
+        var tocs = document.querySelectorAll(".tm-vid-float-toc");
+        var saved = null;
+        try {
+            var raw = localStorage.getItem("tm_vid_float_toc_pos");
+            if (raw) saved = JSON.parse(raw);
+        } catch (e) {}
+
+        for (var i = 0; i < tocs.length; i++) {
+            (function (wrap) {
+                if (saved && typeof saved.left === "number" && typeof saved.top === "number") {
+                    applyFloatTocPosition(wrap, saved.left, saved.top);
+                }
+                if (wrap.getAttribute("data-drag-bound") === "1") return;
+                wrap.setAttribute("data-drag-bound", "1");
+
+                var handles = wrap.querySelectorAll(".tm-vid-float-toc-btn, .tm-vid-float-toc-head");
+                var dragState = null;
+
+                function onMove(ev) {
+                    if (!dragState) return;
+                    var dx = ev.clientX - dragState.startX;
+                    var dy = ev.clientY - dragState.startY;
+                    if (!dragState.moved && Math.hypot(dx, dy) > 6) {
+                        dragState.moved = true;
+                        wrap.classList.add("is-dragging");
+                    }
+                    if (dragState.moved) {
+                        ev.preventDefault();
+                        applyFloatTocPosition(wrap, dragState.origLeft + dx, dragState.origTop + dy);
+                    }
+                }
+
+                function onUp() {
+                    if (!dragState) return;
+                    window.removeEventListener("pointermove", onMove);
+                    window.removeEventListener("pointerup", onUp);
+                    window.removeEventListener("pointercancel", onUp);
+                    wrap.classList.remove("is-dragging");
+                    if (dragState.moved) {
+                        wrap._tmJustDragged = true;
+                        setTimeout(function () { wrap._tmJustDragged = false; }, 120);
+                        var r = wrap.getBoundingClientRect();
+                        try {
+                            localStorage.setItem("tm_vid_float_toc_pos", JSON.stringify({ left: r.left, top: r.top }));
+                        } catch (e) {}
+                        updateFloatTocAlignment(wrap);
+                    }
+                    dragState = null;
+                }
+
+                for (var h = 0; h < handles.length; h++) {
+                    handles[h].addEventListener("pointerdown", function (ev) {
+                        if (ev.button && ev.button !== 0) return;
+                        if (ev.target && ev.target.closest(".tm-vid-float-toc-close")) return;
+                        var rect = wrap.getBoundingClientRect();
+                        dragState = {
+                            startX: ev.clientX,
+                            startY: ev.clientY,
+                            origLeft: rect.left,
+                            origTop: rect.top,
+                            moved: false
+                        };
+                        window.addEventListener("pointermove", onMove, { passive: false });
+                        window.addEventListener("pointerup", onUp);
+                        window.addEventListener("pointercancel", onUp);
+                    });
+                }
+            })(tocs[i]);
+        }
+    };
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", window.tmInitVidFloatTocDrag);
+    } else {
+        window.tmInitVidFloatTocDrag();
+    }
+
     // Floating TOC helpers for VideoList & VideoTimeline
     window.tmToggleVidFloatToc = function (ftocId, forceState) {
         var wrap = document.getElementById(ftocId);
         if (!wrap) return;
+        if (wrap._tmJustDragged && typeof forceState !== "boolean") {
+            return;
+        }
         var nextOpen = typeof forceState === "boolean" ? forceState : !wrap.classList.contains("is-open");
         // Close any other open floating TOCs first
         var allOpen = document.querySelectorAll(".tm-vid-float-toc.is-open");
@@ -4805,6 +4916,9 @@
                 var b0 = allOpen[i].querySelector(".tm-vid-float-toc-btn");
                 if (b0) b0.setAttribute("aria-expanded", "false");
             }
+        }
+        if (nextOpen) {
+            updateFloatTocAlignment(wrap);
         }
         wrap.classList.toggle("is-open", nextOpen);
         var btn = wrap.querySelector(".tm-vid-float-toc-btn");

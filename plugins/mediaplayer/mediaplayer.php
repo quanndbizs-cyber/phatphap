@@ -44,8 +44,8 @@ class mediaplayer extends Plugin
             $this->handleGalleryDownload((string)$_GET['url']);
         }
         if (!$this->adminroute || $this->editorroute) {
-            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261222c');
-            $this->addJS('/mediaplayer/js/mediaplayer.js?20261222c');
+            $this->addCSS('/mediaplayer/css/mediaplayer.css?20261226a');
+            $this->addJS('/mediaplayer/js/mediaplayer.js?20261226a');
         }
     }
 
@@ -2062,8 +2062,8 @@ class mediaplayer extends Plugin
                           . '    </div>'
                           . '    <div class="tm-vid-float-toc-list">' . $ftocItems . '</div>'
                           . '  </div>'
-                          . '  <button type="button" class="tm-vid-float-toc-btn" onclick="window.tmToggleVidFloatToc(\'' . $uid . '_ftoc\')" aria-expanded="false" title="Mở mục lục chuyển nhanh câu chuyện">'
-                          . '    <span>📑</span> <span>Mục lục (' . $total . ')</span>'
+                          . '  <button type="button" class="tm-vid-float-toc-btn" onclick="window.tmToggleVidFloatToc(\'' . $uid . '_ftoc\')" aria-expanded="false" title="Bấm để mở mục lục • Kéo để di chuyển vị trí">'
+                          . '    <span class="tm-vid-float-toc-grip" aria-hidden="true">⠿</span> <span>📑</span> <span>Mục lục (' . $total . ')</span>'
                           . '  </button>'
                           . '</div>';
         }
@@ -2292,8 +2292,8 @@ class mediaplayer extends Plugin
                           . '    </div>'
                           . '    <div class="tm-vid-float-toc-list">' . $ftocItems . '</div>'
                           . '  </div>'
-                          . '  <button type="button" class="tm-vid-float-toc-btn" onclick="window.tmToggleVidFloatToc(\'' . $uid . '_ftoc\')" aria-expanded="false" title="Mở mục lục chuyển nhanh tập phim">'
-                          . '    <span>📑</span> <span>Mục lục (' . $total . ')</span>'
+                          . '  <button type="button" class="tm-vid-float-toc-btn" onclick="window.tmToggleVidFloatToc(\'' . $uid . '_ftoc\')" aria-expanded="false" title="Bấm để mở mục lục • Kéo để di chuyển vị trí">'
+                          . '    <span class="tm-vid-float-toc-grip" aria-hidden="true">⠿</span> <span>📑</span> <span>Mục lục (' . $total . ')</span>'
                           . '  </button>'
                           . '</div>';
         }
