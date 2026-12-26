@@ -1887,6 +1887,29 @@ class mediaplayer extends Plugin
             $pillsHtml .= '</div>';
         }
 
+        $tocHtml = '';
+        if ($total >= 2) {
+            $tocItemsHtml = '';
+            foreach ($items as $i => $st) {
+                $num      = $st['id'] ?? ($i + 1);
+                $rawTitle = (string)($st['title'] ?? ('Câu chuyện ' . $num));
+                $title    = htmlspecialchars($rawTitle, ENT_QUOTES, 'UTF-8');
+                $dur      = htmlspecialchars(trim((string)($st['duration'] ?? '')), ENT_QUOTES, 'UTF-8');
+                $rawTopic = trim((string)($st['topic'] ?? ''));
+                $topic    = htmlspecialchars($rawTopic, ENT_QUOTES, 'UTF-8');
+                $targetId = 'tap-' . htmlspecialchars((string)$num, ENT_QUOTES, 'UTF-8');
+                $tocItemsHtml .= '<a class="tm-vid-toc-item" href="#' . $targetId . '" onclick="var c=document.getElementById(\'' . $targetId . '\');if(c){if(c.style.display===\'none\'){var b=document.querySelector(\'#' . $uid . ' .tm-vidlist-pill[data-topic=all]\');if(b&&window.tmSelectVideoTopic)window.tmSelectVideoTopic(\'' . $uid . '\',\'all\',b);}setTimeout(function(){c.scrollIntoView({behavior:\'smooth\',block:\'start\'});},20);return false;}">'
+                               . '<span class="tm-vid-toc-num">Tập ' . htmlspecialchars((string)$num, ENT_QUOTES, 'UTF-8') . '</span>'
+                               . '<span class="tm-vid-toc-title">' . $title . '</span>'
+                               . ($dur !== '' ? '<span class="tm-vid-toc-dur">' . $dur . '</span>' : '')
+                               . '</a>';
+            }
+            $tocHtml = '<details class="tm-vid-toc">'
+                     . '  <summary class="tm-vid-toc-summary">📑 Mục Lục Nhanh (' . $total . ' câu chuyện — bấm để chuyển tới tập muốn xem)</summary>'
+                     . '  <div class="tm-vid-toc-grid">' . $tocItemsHtml . '</div>'
+                     . '</details>';
+        }
+
         $html = '<div class="tm-vidlist-box" id="' . $uid . '" data-active-topic="all">'
               . '  <div class="tm-vidlist-controls">'
               . '    <div class="tm-tracklist-toolbar tm-vidlist-toolbar">'
@@ -1894,6 +1917,7 @@ class mediaplayer extends Plugin
               . '      <span class="tm-tracklist-count">Hiển thị: <strong class="tm-vidlist-visible">' . $total . '</strong> / ' . $total . ' câu chuyện</span>'
               . '    </div>'
               .      $pillsHtml
+              .      $tocHtml
               . '  </div>'
               . '  <div class="tm-vidlist-items">';
 
@@ -2050,6 +2074,28 @@ class mediaplayer extends Plugin
             $pillsHtml .= '</div>';
         }
 
+        $tocHtml = '';
+        if ($total >= 2) {
+            $tocItemsHtml = '';
+            foreach ($items as $i => $ep) {
+                $epNum    = $ep['episode'] ?? ($ep['id'] ?? ($i + 1));
+                $epLabel  = htmlspecialchars((string)($ep['chapter_label'] ?? ('Tập ' . $epNum)), ENT_QUOTES, 'UTF-8');
+                $rawTitle = (string)($ep['title'] ?? ('Tập ' . $epNum));
+                $title    = htmlspecialchars($rawTitle, ENT_QUOTES, 'UTF-8');
+                $dur      = htmlspecialchars(trim((string)($ep['duration'] ?? '')), ENT_QUOTES, 'UTF-8');
+                $targetId = 'tap-' . htmlspecialchars((string)$epNum, ENT_QUOTES, 'UTF-8');
+                $tocItemsHtml .= '<a class="tm-vid-toc-item" href="#' . $targetId . '" onclick="var c=document.getElementById(\'' . $targetId . '\');if(c){if(c.style.display===\'none\'){var b=document.querySelector(\'#' . $uid . ' .tm-chronicle-era-pill[data-era=all]\');if(b&&window.tmSelectChronicleEra)window.tmSelectChronicleEra(\'' . $uid . '\',\'all\',b);}setTimeout(function(){c.scrollIntoView({behavior:\'smooth\',block:\'start\'});},20);return false;}">'
+                               . '<span class="tm-vid-toc-num">' . $epLabel . '</span>'
+                               . '<span class="tm-vid-toc-title">' . $title . '</span>'
+                               . ($dur !== '' ? '<span class="tm-vid-toc-dur">' . $dur . '</span>' : '')
+                               . '</a>';
+            }
+            $tocHtml = '<details class="tm-vid-toc">'
+                     . '  <summary class="tm-vid-toc-summary">📑 Mục Lục Nhanh (' . $total . ' tập phim — bấm để chuyển tới tập muốn xem)</summary>'
+                     . '  <div class="tm-vid-toc-grid">' . $tocItemsHtml . '</div>'
+                     . '</details>';
+        }
+
         $html = '<div class="tm-chronicle-app" id="' . $uid . '" data-active-era="all">'
               . '  <div class="tm-chronicle-controls">'
               . '    <div class="tm-tracklist-toolbar tm-vidlist-toolbar">'
@@ -2057,6 +2103,7 @@ class mediaplayer extends Plugin
               . '      <span class="tm-tracklist-count">Hiển thị: <strong class="tm-chronicle-visible">' . $total . '</strong> / ' . $total . ' tập</span>'
               . '    </div>'
               .      $pillsHtml
+              .      $tocHtml
               . '  </div>'
               . '  <div class="tm-chronicle-track">';
 
