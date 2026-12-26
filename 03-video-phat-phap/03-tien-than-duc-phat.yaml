@@ -1,12 +1,12 @@
 meta:
-  title: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (9 Tập • Thiền Viện Tại Tâm)'
-  description: 'Tuyển tập 9 câu chuyện Tiền Thân Đức Phật (Bổn Sinh / Jātaka) từ kênh Thiền Viện Tại Tâm: Ẩn sĩ Thiện Huệ, Vua Thi Tỳ, Hoàng tử Ma-ha-tát-đỏa, Chú Thỏ trên mặt trăng, Vua Khỉ, Nai Chúa Lộc Uyển, Thái tử giả câm, Nai Vàng cứu người và Bảy ngày bơi giữa biển.'
+  title: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (12 Tập • Thiền Viện Tại Tâm)'
+  description: 'Tuyển tập 12 câu chuyện Tiền Thân Đức Phật (Bổn Sinh / Jātaka) từ kênh Thiền Viện Tại Tâm: Ẩn sĩ Thiện Huệ, Vua Thi Tỳ, Hoàng tử Ma-ha-tát-đỏa, Chú Thỏ trên mặt trăng, Vua Khỉ, Nai Chúa Lộc Uyển, Thái tử giả câm, Nai Vàng cứu người, Bảy ngày bơi giữa biển, Chùm hoa rơi nhầm chỗ, Chàng trai nuôi cha mẹ mù và Chim nhỏ dập lửa rừng.'
   heroimage: 'https://i.ytimg.com/vi/yY3Obc8ZZoU/maxresdefault.jpg'
   heroimagealt: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (Thiền Viện Tại Tâm)'
   owner: 'quannd'
   author: 'Thiền Viện Tại Tâm • Biên tập: Tịnh Độ Liên Hoa'
   created: '2026-12-20'
-  modified: '2026-12-22'
+  modified: '2026-12-26'
   time: '07-00-00'
   navtitle: 'Tiền Thân Đức Phật'
   pageid: 'tienthandp00001'
@@ -94,3 +94,28 @@ mediaplayer:
         Con tàu bị đắm giữa đại dương mênh mông, mọi người trên tàu đều hoảng loạn buông xuôi. Chỉ riêng chàng thái tử mười sáu tuổi vẫn kiên cường bơi suốt bảy ngày bảy đêm giữa biển khơi không thấy bến bờ. Khi nữ thần biển hiện ra hỏi: «Không thấy bờ, sao ngươi còn bơi?», câu trả lời của chàng trai đã trở thành biểu tượng bất hủ suốt hơn hai nghìn năm.
         Tập phim truyền cảm hứng mạnh mẽ về hạnh Tinh Tấn (Mahājanaka Jātaka) trong mọi nghịch cảnh cuộc đời.
       lesson: 'Tinh tấn là dốc hết sức làm điều đúng đắn ngay cả khi chưa nhìn thấy kết quả trước mắt. Người không bỏ cuộc giữa giông bão sẽ tự tạo ra nhân duyên tốt lành để vượt thoát bế tắc.'
+    - id: 10
+      topic: 'Buông Bỏ Oán Thù'
+      title: 'Tập 10: Một Chùm Hoa Rơi Nhầm Chỗ – Và Mối Hận Kéo Dài Qua Một Kiếp Người'
+      duration: '36:50'
+      video_url: 'https://www.youtube.com/watch?v=tiirRNI1wo8'
+      intro: |
+        Chỉ từ một chùm hoa vô tình rơi nhầm chỗ trong buổi lễ, một mối hiềm khích tưởng chừng nhỏ nhặt đã âm ỉ lớn dần thành oán thù sâu nặng, kéo dài từ kiếp này sang kiếp khác. Khi tâm sân hận không được hóa giải, cả người gây oán lẫn người ôm hận đều tự giam mình trong vòng xoáy khổ đau.
+        Tập phim gợi mở bài học sâu sắc về nhân duyên – quả báo và sức mạnh chuyển hóa của lòng bao dung.
+      lesson: 'Oán thù không bao giờ dứt được bằng oán thù; chỉ có sự tỉnh thức, biết buông bỏ chấp niệm ngay từ những va chạm nhỏ nhất trong đời sống mới giúp tâm hồn thực sự bình an.'
+    - id: 11
+      topic: 'Hiếu Hạnh & Cảm Hóa'
+      title: 'Tập 11: Chàng Trai Nuôi Cha Mẹ Mù Trúng Tên Vua Khi Đi Lấy Nước'
+      video_url: 'https://www.youtube.com/watch?v=0unW2_El_aU'
+      intro: |
+        Giữa rừng sâu yên tĩnh, chàng trai trẻ Thiện Tử (Sāma) ngày đêm tận tụy phụng dưỡng cha mẹ già mù lòa. Một hôm ra suối gánh nước, chàng vô tình trúng mũi tên tẩm độc của nhà vua đang đi săn. Trong hơi thở mong manh, điều duy nhất chàng lo lắng không phải nỗi đau của bản thân mà là cảnh cha mẹ già không người nương tựa.
+        Tấm lòng hiếu thảo thuần khiết và tâm từ bi không một lời oán trách đã làm lay động cả trời đất lẫn vị quân vương.
+      lesson: 'Chữ Hiếu và tâm không oán hận có sức mạnh cảm hóa kỳ diệu; sống trọn vẹn với bổn phận yêu thương gia đình chính là nền tảng vững chắc nhất của mọi công đức.'
+    - id: 12
+      topic: 'Tinh Tấn & Lòng Biết Ơn'
+      title: 'Tập 12: Con Chim Nhỏ Ngậm Nước Dập Lửa Cả Khu Rừng'
+      video_url: 'https://www.youtube.com/watch?v=OGvbT0y5Dko'
+      intro: |
+        Cả khu rừng bốc cháy dữ dội, muông thú hoảng loạn bỏ chạy tán loạn. Chỉ riêng một chú chim nhỏ bay ngược về phía đám cháy, nhúng đôi cánh xuống hồ nước rồi bay lên rảy từng giọt nước xuống ngọn lửa — một lần, hai lần, trăm lần không ngừng nghỉ. Khi vị trời trên cao hỏi: «Chút nước trên cánh ngươi làm sao dập được cả khu rừng?», câu trả lời của chú chim đã làm cả bầu trời đổ mưa.
+        Tập phim kể về hạnh Tinh Tấn và Lòng Biết Ơn: dốc hết sức mình đền đáp nơi đã từng che chở, dù sức mình nhỏ bé.
+      lesson: 'Đừng bao giờ coi thường những việc thiện nhỏ bé mình có thể làm; khi hành động với trọn vẹn lòng biết ơn và ý chí không bỏ cuộc, từng giọt nước nhỏ vẫn đủ sức lay động lòng người và chuyển hóa nghịch cảnh.'
