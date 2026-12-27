@@ -31,6 +31,8 @@ Chuyên mục **Pháp Hộ Niệm** được xây dựng làm **kim chỉ nam v�
     * Toàn văn **Phật Thuyết A Di Đà Kinh** (Hán dịch: Ngài Cưu Ma La Thập; Việt dịch: Sư cụ Thích Tuệ Nhuận), kèm **Khóa Lễ Tịnh Độ** và **Ngẫu Ích Đại Sư Yếu Giải** lược giải.
 11. **[Bài 11: Kinh Vô Lượng Thọ (48 Phẩm — HT. Thích Đức Niệm)](/phat-giao/phap-ho-niem/kinh-vo-luong-tho)**
     * Toàn văn **Phật Thuyết Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác Kinh** (Nguyên Hán bản: Ngài Hạ Liên Cư hội tập; Việt dịch: HT. Thích Đức Niệm & Cư sĩ Minh Chánh), đầy đủ 48 phẩm, 48 Đại Nguyện và Nghi thức Khai Kinh – Hồi Hướng.
+12. **[Bài 12: Công Đức Niệm Phật — Tăng Trưởng Tín Tâm](/phat-giao/phap-ho-niem/cong-duc-niem-phat)**
+    * Tổng hợp từ **Niệm Phật Kính** (Đại sư Đạo Cảnh & Đại sư Thiện Đạo) và video tham khảo: lý giải **niệm Phật 1 câu diệt tội 80 ức kiếp**, **10 niệm diệt tội nhiều kiếp**, sự tích **Quốc vương cầu pháp Niệm Phật Tam Muội** và sức mạnh Tha lực – Tự lực giúp hành giả vững chắc Tín tâm.
 
 ---
 
