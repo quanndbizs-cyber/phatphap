@@ -98,4 +98,4 @@ Tổng hợp từ *Thiện Đạo Xà Lê Tập* (23 lợi ích), *Hòa thượn
 
 ---
 
-> ☸ **Liên kết trong chuyên mục Pháp Hộ Niệm:** [Bài 1: Tổng Quan Pháp Hộ Niệm](/phat-giao/phap-ho-niem/tong-quan-va-phuong-huong-tu-hoc) • [Bài 9: Ngũ Kinh Tịnh Độ](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do) • [Bài 10: Kinh A Di Đà](/phat-giao/phap-ho-niem/kinh-a-di-da) • [Bài 11: Kinh Vô Lượng Thọ](/phat-giao/phap-ho-niem/kinh-vo-luong-tho) • [← Về Mục Lục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)
+> ☸ **Liên kết trong chuyên mục Pháp Hộ Niệm:** [Bài 1: Tổng Quan Pháp Hộ Niệm](/phat-giao/phap-ho-niem/tong-quan-va-phuong-huong-tu-hoc) • [Bài 9: Ngũ Kinh Tịnh Độ](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do) • [Kinh A Di Đà](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-a-di-da) • [Kinh Vô Lượng Thọ](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-vo-luong-tho) • [← Về Mục Lục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)
