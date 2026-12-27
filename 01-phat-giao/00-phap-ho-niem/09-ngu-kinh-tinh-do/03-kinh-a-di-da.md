@@ -902,4 +902,4 @@ HẾT
 
 ---
 
-> ☸ **Xem thêm trong chuyên mục Pháp Hộ Niệm:** [Ngũ Kinh Tịnh Độ & Kinh Lăng Nghiêm — Chương Đại Thế Chí Niệm Phật](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do) • [← Về Mục Lục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)
+> ☸ **Xem thêm trong chuyên mục Pháp Hộ Niệm:** [5. Kinh Lăng Nghiêm — Chương Đại Thế Chí Niệm Phật](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-dai-the-chi-niem-phat) • [← Về Ngũ Kinh Tịnh Độ](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do) • [← Về Mục Lục Pháp Hộ Niệm](/phat-giao/phap-ho-niem)

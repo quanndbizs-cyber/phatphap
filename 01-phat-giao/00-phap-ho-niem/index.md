@@ -25,13 +25,14 @@ Chuyên mục **Pháp Hộ Niệm** được xây dựng làm **kim chỉ nam v�
    * Trọn bộ 23 phần pháp âm sách nói (*Tọa đàm 1 → 48*, nguồn [Tịnh Tông Học Hội](https://ph.tinhtong.vn/Home/MP3?p=MP3*-+z+CS+Dieu+Am*48+Toa+Dam+Ho+Niem+Chu+Y)) do **Cư sĩ Diệu Âm Úc Châu** thực hiện tại Niệm Phật Đường A Di Đà Brisbane, tích hợp trình phát MP3 trực tiếp, tóm tắt từng phần và liên kết đối chiếu với **[Bài 5: Tâm Yếu Pháp Hộ Niệm](/phat-giao/phap-ho-niem/tam-yeu-tu-hoc-48-toa-dam-ho-niem)**.
 8. **[Bài 8: Nghi Thức Trợ Niệm Cho Người Niệm Phật (Toàn Tập & Hướng Dẫn Khai Thị Theo Thời Điểm)](/phat-giao/phap-ho-niem/nghi-thuc-tro-niem-nguoi-niem-phat)**
    * Bộ nghi thức trợ niệm chuẩn mực kèm **Mục lục đầy đủ** đi tới từng phần (15 quy định gia đình, nghi thức khởi lễ & hồi hướng, khai thị người bệnh, oan gia trái chủ, dấu hiệu lâm chung – hấp hối, khai thị hương linh sau tắt thở, thăm khám điểm ấm, tẩm liệm, hộ trì 49 ngày và nghi thức phóng sinh), phân định rõ **thời điểm & hoàn cảnh áp dụng** và liên kết trực tiếp tới **[Các Bài Khai Thị Mẫu & Thực Tế](/phat-giao/cac-bai-khai-thi)**.
-9. **[Bài 9: Ngũ Kinh Tịnh Độ — Kinh Lăng Nghiêm (Chương Đại Thế Chí Niệm Phật)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do)**
-   * Hệ thống **5 bộ kinh trọng yếu của Pháp môn Tịnh Độ**, gồm toàn văn **Kinh Lăng Nghiêm — Chương Đại Thế Chí Bồ Tát Niệm Phật Viên Thông** (*"thu nhiếp tất cả sáu căn, chuyên một tịnh niệm nối nhau liền liền"*), video tham khảo và liên kết tới các bộ kinh Tịnh Độ.
-10. **[Bài 10: Kinh A Di Đà (Chánh Văn & Ngẫu Ích Đại Sư Yếu Giải)](/phat-giao/phap-ho-niem/kinh-a-di-da)**
-    * Toàn văn **Phật Thuyết A Di Đà Kinh** (Hán dịch: Ngài Cưu Ma La Thập; Việt dịch: Sư cụ Thích Tuệ Nhuận), kèm **Khóa Lễ Tịnh Độ** và **Ngẫu Ích Đại Sư Yếu Giải** lược giải.
-11. **[Bài 11: Kinh Vô Lượng Thọ (48 Phẩm — HT. Thích Đức Niệm)](/phat-giao/phap-ho-niem/kinh-vo-luong-tho)**
-    * Toàn văn **Phật Thuyết Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác Kinh** (Nguyên Hán bản: Ngài Hạ Liên Cư hội tập; Việt dịch: HT. Thích Đức Niệm & Cư sĩ Minh Chánh), đầy đủ 48 phẩm, 48 Đại Nguyện và Nghi thức Khai Kinh – Hồi Hướng.
-12. **[Bài 12: Công Đức Niệm Phật — Tăng Trưởng Tín Tâm](/phat-giao/phap-ho-niem/cong-duc-niem-phat)**
+9. **[Bài 9: Ngũ Kinh Tịnh Độ (5 Bộ Kinh Trọng Yếu)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do)**
+   * Hệ thống đầy đủ **5 bộ kinh trọng yếu của Pháp môn Tịnh Độ** được sắp xếp trong menu con:
+     * **[1. Kinh Vô Lượng Thọ (48 Phẩm — HT. Thích Đức Niệm)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-vo-luong-tho)**
+     * **[2. Kinh Quán Vô Lượng Thọ (HT. Thích Trí Tịnh)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-quan-vo-luong-tho)**
+     * **[3. Kinh A Di Đà (Chánh Văn & Ngẫu Ích Đại Sư Yếu Giải)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-a-di-da)**
+     * **[4. Kinh Hoa Nghiêm — Phẩm Phổ Hiền Hạnh Nguyện (Mười Đại Nguyện Vương)](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-pho-hien-hanh-nguyen)**
+     * **[5. Kinh Thủ Lăng Nghiêm — Chương Đại Thế Chí Niệm Phật](/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-dai-the-chi-niem-phat)**
+10. **[Bài 10: Công Đức Niệm Phật — Tăng Trưởng Tín Tâm](/phat-giao/phap-ho-niem/cong-duc-niem-phat)**
     * Tổng hợp từ **Niệm Phật Kính** (Đại sư Đạo Cảnh & Đại sư Thiện Đạo) và video tham khảo: lý giải **niệm Phật 1 câu diệt tội 80 ức kiếp**, **10 niệm diệt tội nhiều kiếp**, sự tích **Quốc vương cầu pháp Niệm Phật Tam Muội** và sức mạnh Tha lực – Tự lực giúp hành giả vững chắc Tín tâm.
 
 ---
