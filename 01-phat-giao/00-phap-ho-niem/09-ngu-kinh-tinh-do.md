@@ -9,7 +9,7 @@
 
 | STT | Tên Bộ Kinh | Nội Dung Trọng Tâm | Trạng Thái / Truy Cập |
 | :---: | :--- | :--- | :--- |
-| **1** | **Kinh Vô Lượng Thọ** | Nhân địa tu hành của Pháp Tạng Tỳ-kheo, **48 Đại Nguyện** (đặc biệt Nguyện thứ 18: *Mười niệm tất sinh*) và công đức trang nghiêm cõi Tây Phương Cực Lạc. | ⏳ *Đang chờ xác nhận bản nguồn* |
+| **1** | **Kinh Vô Lượng Thọ** | Nhân địa tu hành của Pháp Tạng Tỳ-kheo, **48 Đại Nguyện** (đặc biệt Nguyện thứ 18: *Mười niệm tất sinh*) và công đức trang nghiêm cõi Tây Phương Cực Lạc. | [📖 Đọc toàn văn (48 phẩm)](/phat-giao/phap-ho-niem/kinh-vo-luong-tho) |
 | **2** | **Kinh Quán Vô Lượng Thọ** | Mười sáu phép quán tưởng Tây Phương và **Cửu phẩm vãng sinh** (đặc biệt *Hạ phẩm hạ sinh*: lúc lâm chung gặp thiện tri thức khai thị niệm mười tiếng liền được tiếp dẫn). | *Sẽ bổ sung toàn văn* |
 | **3** | **Kinh A Di Đà** | Khuyên phát **Tín – Nguyện – Trì Danh** từ một đến bảy ngày nhất tâm bất loạn, lúc lâm chung tâm không điên đảo liền được Phật A Di Đà hiện tiền tiếp dẫn. | [📖 Đọc toàn văn & Yếu Giải](/phat-giao/phap-ho-niem/kinh-a-di-da) |
 | **4** | **Kinh Hoa Nghiêm — Phẩm Phổ Hiền Hạnh Nguyện** | **Mười Đại Nguyện Vương** của Bồ-tát Phổ Hiền dẫn về Tây Phương Cực Lạc, làm quy hướng tối hậu cho hàng Bồ-tát Đẳng Giác. | *Sẽ bổ sung toàn văn* |
@@ -44,7 +44,7 @@ Ngài Đại Thế Chí, con đấng pháp vương, cùng 52 vị đại Bồ-t�
 ## Các Bộ Kinh Khác Trong Ngũ Kinh Tịnh Độ
 
 * **[📖 Kinh A Di Đà (Chánh Văn & Ngẫu Ích Đại Sư Yếu Giải)](/phat-giao/phap-ho-niem/kinh-a-di-da):** Toàn văn bản Việt dịch của Sư cụ Thích Tuệ Nhuận kèm Khóa Lễ Tịnh Độ và Ngẫu Ích Đại Sư Yếu Giải.
-* **Kinh Vô Lượng Thọ:** *(Đang chuẩn bị cập nhật toàn văn sau khi xác nhận bản dịch nguồn).*
+* **[📖 Kinh Vô Lượng Thọ (48 Phẩm — HT. Thích Đức Niệm)](/phat-giao/phap-ho-niem/kinh-vo-luong-tho):** Toàn văn *Phật Thuyết Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác Kinh* (Nguyên Hán bản: Ngài Hạ Liên Cư hội tập; Việt dịch: HT. Thích Đức Niệm & Cư sĩ Minh Chánh), đầy đủ 48 phẩm, 48 Đại Nguyện và Nghi thức Khai Kinh – Hồi Hướng.
 
 ---
 

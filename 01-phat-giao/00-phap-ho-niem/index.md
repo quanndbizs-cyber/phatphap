@@ -29,6 +29,8 @@ Chuyên mục **Pháp Hộ Niệm** được xây dựng làm **kim chỉ nam v�
    * Hệ thống **5 bộ kinh trọng yếu của Pháp môn Tịnh Độ**, gồm toàn văn **Kinh Lăng Nghiêm — Chương Đại Thế Chí Bồ Tát Niệm Phật Viên Thông** (*"thu nhiếp tất cả sáu căn, chuyên một tịnh niệm nối nhau liền liền"*), video tham khảo và liên kết tới các bộ kinh Tịnh Độ.
 10. **[Bài 10: Kinh A Di Đà (Chánh Văn & Ngẫu Ích Đại Sư Yếu Giải)](/phat-giao/phap-ho-niem/kinh-a-di-da)**
     * Toàn văn **Phật Thuyết A Di Đà Kinh** (Hán dịch: Ngài Cưu Ma La Thập; Việt dịch: Sư cụ Thích Tuệ Nhuận), kèm **Khóa Lễ Tịnh Độ** và **Ngẫu Ích Đại Sư Yếu Giải** lược giải.
+11. **[Bài 11: Kinh Vô Lượng Thọ (48 Phẩm — HT. Thích Đức Niệm)](/phat-giao/phap-ho-niem/kinh-vo-luong-tho)**
+    * Toàn văn **Phật Thuyết Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác Kinh** (Nguyên Hán bản: Ngài Hạ Liên Cư hội tập; Việt dịch: HT. Thích Đức Niệm & Cư sĩ Minh Chánh), đầy đủ 48 phẩm, 48 Đại Nguyện và Nghi thức Khai Kinh – Hồi Hướng.
 
 ---
 
