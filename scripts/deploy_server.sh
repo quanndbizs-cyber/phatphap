@@ -29,6 +29,7 @@ chmod +x "$BASE_DIR/scripts/"*.sh 2>/dev/null || true
 FORCE_PULL=false
 SKIP_TEST=false
 NO_ROLLBACK=false
+FROM_WEB=false
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -38,6 +39,10 @@ while [[ $# -gt 0 ]]; do
             ;;
         --skip-test)
             SKIP_TEST=true
+            shift
+            ;;
+        --from-web)
+            FROM_WEB=true
             shift
             ;;
         --no-rollback)
@@ -351,13 +356,17 @@ if [[ -n "$SYSTEMCTL" && -x "$SYSTEMCTL" ]]; then
     done
 
     if [[ -n "$PHP_SVC" ]]; then
-        echo "   + Đang reload $PHP_SVC..."
-        if [[ "$(id -u)" -eq 0 ]]; then
-            "$SYSTEMCTL" reload "$PHP_SVC"
+        if [[ "$FROM_WEB" == "true" ]]; then
+            echo "   [INFO] Deploy được gọi từ Web/API; bỏ qua reload $PHP_SVC để không ngắt worker đang stream kết quả."
         else
-            sudo -n "$SYSTEMCTL" reload "$PHP_SVC" 2>/dev/null || true
+            echo "   + Đang reload $PHP_SVC..."
+            if [[ "$(id -u)" -eq 0 ]]; then
+                "$SYSTEMCTL" reload "$PHP_SVC"
+            else
+                sudo -n "$SYSTEMCTL" reload "$PHP_SVC" 2>/dev/null || true
+            fi
+            echo "   [✓] $PHP_SVC đã được reload."
         fi
-        echo "   [✓] $PHP_SVC đã được reload."
     fi
 
     if "$SYSTEMCTL" is-active --quiet nginx 2>/dev/null; then
