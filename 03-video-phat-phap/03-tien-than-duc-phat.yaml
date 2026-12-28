@@ -1,12 +1,12 @@
 meta:
-  title: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (12 Tập • Thiền Viện Tại Tâm)'
-  description: 'Tuyển tập 12 câu chuyện Tiền Thân Đức Phật (Bổn Sinh / Jātaka) từ kênh Thiền Viện Tại Tâm: Ẩn sĩ Thiện Huệ, Vua Thi Tỳ, Hoàng tử Ma-ha-tát-đỏa, Chú Thỏ trên mặt trăng, Vua Khỉ, Nai Chúa Lộc Uyển, Thái tử giả câm, Nai Vàng cứu người, Bảy ngày bơi giữa biển, Chùm hoa rơi nhầm chỗ, Chàng trai nuôi cha mẹ mù và Chim nhỏ dập lửa rừng.'
+  title: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (14 Tập • Thiền Viện Tại Tâm)'
+  description: 'Tuyển tập 14 câu chuyện Tiền Thân Đức Phật (Bổn Sinh / Jātaka) từ kênh Thiền Viện Tại Tâm: Ẩn sĩ Thiện Huệ, Vua Thi Tỳ, Hoàng tử Ma-ha-tát-đỏa, Chú Thỏ trên mặt trăng, Vua Khỉ, Nai Chúa Lộc Uyển, Thái tử giả câm, Nai Vàng cứu người, Bảy ngày bơi giữa biển, Chùm hoa rơi nhầm chỗ, Chàng trai nuôi cha mẹ mù, Chim nhỏ dập lửa rừng, Cậu bé 7 tuổi xử án và Thái tử Tu Đại Noa.'
   heroimage: 'https://i.ytimg.com/vi/yY3Obc8ZZoU/maxresdefault.jpg'
   heroimagealt: 'Tiền Thân Đức Phật — Những Câu Chuyện Bổn Sinh (Thiền Viện Tại Tâm)'
   owner: 'quannd'
   author: 'Thiền Viện Tại Tâm • Biên tập: Tịnh Độ Liên Hoa'
   created: '2026-12-20'
-  modified: '2026-12-26'
+  modified: '2026-12-28'
   time: '07-00-00'
   navtitle: 'Tiền Thân Đức Phật'
   pageid: 'tienthandp00001'
@@ -119,3 +119,19 @@ mediaplayer:
         Cả khu rừng bốc cháy dữ dội, muông thú hoảng loạn bỏ chạy tán loạn. Chỉ riêng một chú chim nhỏ bay ngược về phía đám cháy, nhúng đôi cánh xuống hồ nước rồi bay lên rảy từng giọt nước xuống ngọn lửa — một lần, hai lần, trăm lần không ngừng nghỉ. Khi vị trời trên cao hỏi: «Chút nước trên cánh ngươi làm sao dập được cả khu rừng?», câu trả lời của chú chim đã làm cả bầu trời đổ mưa.
         Tập phim kể về hạnh Tinh Tấn và Lòng Biết Ơn: dốc hết sức mình đền đáp nơi đã từng che chở, dù sức mình nhỏ bé.
       lesson: 'Đừng bao giờ coi thường những việc thiện nhỏ bé mình có thể làm; khi hành động với trọn vẹn lòng biết ơn và ý chí không bỏ cuộc, từng giọt nước nhỏ vẫn đủ sức lay động lòng người và chuyển hóa nghịch cảnh.'
+    - id: 13
+      topic: 'Trí Tuệ & Công Minh'
+      title: 'Tập 13: Cậu Bé 7 Tuổi Xử Án Giỏi Hơn Cả Triều Đình'
+      video_url: 'https://www.youtube.com/watch?v=YTxy5v5E240'
+      intro: |
+        Hai người đàn bà cùng giành một đứa bé. Hai người đàn ông cùng nhận một con bò. Hai cô gái cùng nhận một chuỗi hạt. Cả làng lẫn triều đình đều lúng túng không phân định nổi thật giả — cho đến khi một cậu bé 7 tuổi (tiền thân Bồ-tát Mahosadha) bước ra dùng trí tuệ quan sát tâm lý đầy tài tình để giải quyết.
+        Tập phim kể về Ba-la-mật Trí Tuệ: biết nhìn thấu sự thật đằng sau vẻ ngoài tranh chấp để bảo vệ lẽ phải và tình thương.
+      lesson: 'Trí tuệ chân thật không dùng lời to tiếng để áp đảo, mà biết bình tĩnh quan sát, phân biệt đúng sai và khơi dậy phần lương thiện bên trong mỗi con người.'
+    - id: 14
+      topic: 'Hạnh Bố Thí Trọn Vẹn'
+      title: 'Tập 14: Thái Tử Cho Đi Voi Báu Của Vương Quốc Nên Bị Đày Vào Rừng – Tu Đại Noa (Phần 1)'
+      video_url: 'https://www.youtube.com/watch?v=Zzg8qfAl9SE'
+      intro: |
+        Thái tử Tu Đại Noa (Vessantara) vừa chào đời đã cất tiếng: «Mẹ ơi, con muốn cho.» Lớn lên, chàng bố thí vàng bạc, xe ngựa và cả con voi trắng quý báu nhất của vương quốc cho nước láng giềng đang gặp hạn hán. Dân chúng bất bình khiến chàng bị đày vào rừng sâu cùng vợ con, nhưng trên đường đi chàng vẫn tiếp tục xả thí không chút tiếc nuối.
+        Đây là phần đầu câu chuyện về kiếp sống cuối cùng của Bồ-tát trên cõi người trước khi thị hiện thành Phật: hạnh Bố Thí Ba-la-mật viên mãn.
+      lesson: 'Bố thí Ba-la-mật là trao đi vì lòng thương muốn cứu khổ, không giữ tâm mong cầu đền đáp hay sợ mất mát; càng buông xuống sự chấp giữ của cải, tâm hồn càng tự tại rộng lớn.'
