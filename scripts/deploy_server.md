@@ -45,4 +45,36 @@ cd /var/www/html/phatphap
 
 # Bỏ qua Test Kit nếu cần:
 ./scripts/deploy_server.sh --skip-test
+
+# Chế độ gọi từ Web Console / Deploy API (bỏ qua reload PHP-FPM để không đóng worker đang stream SSE):
+./scripts/deploy_server.sh --from-web
 ```
+
+## 4. Deploy & Xem Log từ xa qua Deploy API (`deploy_api.sh` / `sites_api.php`)
+
+Khi cấu hình biến môi trường `API_DEPLOY_URL` (vd: `https://qts-home.duckdns.org/dpl/`) và `DEPLOY_API_TOKEN` (Bearer token):
+
+> **Cơ chế `--from-web`:** Khi Deploy API (`deploy_action.php`) hoặc Web Console kích hoạt deploy, hệ thống sẽ tự động truyền cờ `--from-web` cho `scripts/deploy_server.sh`. Khi nhận cờ này, script bỏ qua bước `systemctl reload php8.4-fpm` để tránh đóng worker PHP-FPM đang stream log SSE.
+
+### Chạy deploy & kiểm tra trạng thái
+```bash
+# Kiểm tra trạng thái site & commit đang chạy
+./scripts/deploy_api.sh --status
+
+# Chạy deploy (stream log trực tiếp)
+./scripts/deploy_api.sh
+```
+
+### Xem lại log deploy theo khoảng thời gian (`deploy_logs_range`)
+Gọi endpoint `sites_api.php?action=deploy_logs_range` (lưu ý URL-encode dấu `+` thành `%2B` ở phần múi giờ `+07:00`):
+
+```bash
+curl -sS -H "Authorization: Bearer $DEPLOY_API_TOKEN" \
+  "${API_DEPLOY_URL%/}/sites_api.php?action=deploy_logs_range&site_id=phatphap&from=2026-12-28T00:00:00%2B07:00&to=2026-12-28T23:59:59%2B07:00"
+```
+
+Tham số:
+- `action`: `deploy_logs_range`
+- `site_id`: ID của site trong `sites.json` (mặc định `phatphap`)
+- `from`, `to`: Thời gian ISO-8601 có múi giờ (vd: `2026-12-28T00:00:00%2B07:00`)
+
