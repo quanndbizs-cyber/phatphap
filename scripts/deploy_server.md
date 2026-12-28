@@ -45,11 +45,16 @@ cd /var/www/html/phatphap
 
 # Bỏ qua Test Kit nếu cần:
 ./scripts/deploy_server.sh --skip-test
+
+# Chế độ gọi từ Web Console / Deploy API (bỏ qua reload PHP-FPM để không đóng worker đang stream SSE):
+./scripts/deploy_server.sh --from-web
 ```
 
 ## 4. Deploy & Xem Log từ xa qua Deploy API (`deploy_api.sh` / `sites_api.php`)
 
 Khi cấu hình biến môi trường `API_DEPLOY_URL` (vd: `https://qts-home.duckdns.org/dpl/`) và `DEPLOY_API_TOKEN` (Bearer token):
+
+> **Cơ chế `--from-web`:** Khi Deploy API (`deploy_action.php`) hoặc Web Console kích hoạt deploy, hệ thống sẽ tự động truyền cờ `--from-web` cho `scripts/deploy_server.sh`. Khi nhận cờ này, script bỏ qua bước `systemctl reload php8.4-fpm` để tránh đóng worker PHP-FPM đang stream log SSE.
 
 ### Chạy deploy & kiểm tra trạng thái
 ```bash
