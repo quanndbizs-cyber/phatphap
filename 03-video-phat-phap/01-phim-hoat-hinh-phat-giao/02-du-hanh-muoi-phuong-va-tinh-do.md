@@ -1,4 +1,4 @@
-# Phần 2: Chú Tiểu Du Hành Mười Phương & Quê Hương Tịnh Độ (14 Tập)
+# Phần 2: Chú Tiểu Du Hành Mười Phương & Quê Hương Tịnh Độ (15 Tập)
 
 > **Chủ đề trọng tâm:** Mở rộng **thế giới quan Phật giáo** vượt ra khỏi cái nhìn hạn hẹp thường nhật — cùng chú Tiểu Chân Tâm du hành qua các cõi trời Dục giới, Sắc giới để thấy rõ hạnh phúc bền vững không nằm ở sự hưởng thụ vật chất, đồng thời lắng nghe chư Đại Bồ Tát chỉ dạy cách báo hiếu cha mẹ, hồi hướng phước lành và nhiếp tâm hướng về **Tây Phương Cực Lạc**.
 >

@@ -1,12 +1,12 @@
 meta:
-  title: 'Phần 2: Chú Tiểu Du Hành Mười Phương & Tịnh Độ — Hoạt Hình Phật Giáo (14 Tập)'
-  description: '14 tập phim hoạt hình theo chân chú Tiểu Chân Tâm du hành qua các cõi trời và Tây Phương Cực Lạc, học về hiếu đạo hồi hướng, chánh niệm Niệm Phật và lẽ vô thường.'
+  title: 'Phần 2: Chú Tiểu Du Hành Mười Phương & Tịnh Độ — Hoạt Hình Phật Giáo (15 Tập)'
+  description: '15 tập phim hoạt hình theo chân chú Tiểu Chân Tâm du hành qua các cõi trời, Tịnh Lưu Ly Thế Giới và Tây Phương Cực Lạc, học về hiếu đạo hồi hướng, chánh niệm Niệm Phật và lẽ vô thường.'
   heroimage: 'https://i.ytimg.com/vi/dWRWjh13d2Q/maxresdefault.jpg'
   heroimagealt: 'Hoạt Hình Chú Tiểu Chân Tâm — Du Hành Mười Phương & Tịnh Độ'
   owner: 'quannd'
   author: 'Hải Triều Âm (@haitrieuamvn) • Biên tập: Tịnh Độ Liên Hoa'
   created: '2026-11-28'
-  modified: '2026-11-28'
+  modified: '2026-12-28'
   time: '08-45-00'
   navtitle: 'Du Hành Mười Phương & Tịnh Độ'
   pageid: 'hoathinhpg00003'
@@ -18,8 +18,8 @@ mediaplayer:
       title: 'Đại Thế Chí Bồ Tát khai thị pháp môn Niệm Phật – Miệng niệm Phật, còn tâm đang ở đâu?'
       duration: '7:08'
       video_url: 'https://www.youtube.com/watch?v=sl9NsxT9JkI'
-      read_url: '/phat-giao/khuyen-nguoi-niem-phat'
-      read_label: '📖 Khuyên Người Niệm Phật'
+      read_url: '/phat-giao/phap-ho-niem/ngu-kinh-tinh-do/kinh-dai-the-chi-niem-phat'
+      read_label: '📖 Kinh Đại Thế Chí Niệm Phật'
       intro: |
         Chú Tiểu Chân Tâm hớn hở khoe mình vừa niệm đủ một trăm câu Phật hiệu, nhưng câu hỏi hiền từ của Đại Thế Chí Bồ Tát khiến bé giật mình: 'Miệng con gọi Phật, vậy lúc ấy tâm con đang nhớ ai?'
         Câu chuyện mở ra phương hướng cốt tủy nhất cho cả người mới tìm hiểu lẫn người hành trì Niệm Phật giữa đời sống bận rộn.
@@ -151,3 +151,11 @@ mediaplayer:
         Đứng trước vị Đại Phạm Thiên oai nghiêm được cả hội chúng kính ngưỡng, một câu hỏi ngây thơ nhưng thẳng thắn của chú Tiểu khiến chính Đại Phạm Thiên phải nắm tay đưa bé ra riêng và thành thật thừa nhận giới hạn của mình.
         Tập phim mang đến câu chuyện kinh điển đầy hóm hỉnh về sự trung thực trí tuệ và đức khiêm cung.
       lesson: 'Bài học quý giá cho công việc và học tập: dám nhận ''điều này tôi chưa biết'' không làm giảm giá trị của một người, mà chính là khởi đầu của trí tuệ chân thật; ngược lại, sĩ diện che giấu cái dốt mới là rào cản lớn nhất ngăn ta tiến bộ.'
+    - id: 15
+      topic: 'Du hành cõi Tịnh Độ phương Đông'
+      title: 'Chơn Tâm Đến Tịnh Lưu Ly Thế Giới — 12 Đại Nguyện Của Đức Dược Sư Là Gì?'
+      video_url: 'https://www.youtube.com/watch?v=UPBhK_09mCY'
+      intro: |
+        Không chỉ hướng về Tây Phương Cực Lạc, trong chuyến du hành mười phương lần này, chú Tiểu Chân Tâm còn đặt chân đến cõi Tịnh Lưu Ly thanh tịnh ở phương Đông để tìm hiểu về 12 Đại Nguyện cứu khổ ban vui của Đức Phật Dược Sư Lưu Ly Quang Như Lai.
+        Tập phim giúp người trẻ hiểu rõ ý nghĩa thiết thực của việc cầu nguyện sức khỏe, bình an gắn liền với sự chuyển hóa tâm bệnh tham – sân – si.
+      lesson: 'Muốn thân tâm an ổn không bệnh khổ, ngoài việc chăm sóc sức khỏe thể chất, điều cốt lõi là thực hành lòng từ bi, giữ tâm sáng trong như lưu ly và phát nguyện giúp đỡ người khác vượt qua khó khăn.'
